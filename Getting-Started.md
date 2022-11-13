@@ -8,7 +8,6 @@
 
 **File Menu**
 
-
 | Shortcut Keys    | Description              |
 |------------------|--------------------------|
 | Ctrl + Shift + N | Create a new project     |           
@@ -18,7 +17,6 @@
 
 **Launch Utilities**
 
-
 | Shortcut Keys  | Description                                 |
 |----------------|---------------------------------------------|
 | Ctrl + Alt +p  | Start Spy from the UI and open Spy window   |           
@@ -26,13 +24,9 @@
 | Alt+S          | To start Spy during Heal                    |           
 | Ctrl + Alt + I | start Image Spy                             |
 | Ctrl + Alt + M | start Mobile Spy                            |           
-| Ctrl + Alt + R | start Recording                             |           
+| Ctrl + Alt + R | start Recording                             |
 
-
-
-
-## Navigation
-
+**Navigation**
 
 | Shortcut Keys   | Description                      |
 |-----------------|----------------------------------|
@@ -41,11 +35,7 @@
 | Alt+ shift + D  | Navigate to DASHBOARD            |           
 | Alt+ shift + A  | Adjust UI                        |
 
-
-
-
-## Workspace
-
+**Workspace**
 
 | Shortcut Keys | Description       |
 |---------------|-------------------|
@@ -54,11 +44,7 @@
 | Ctrl + B      | Toggle Breakpoint |           
 | Ctrl + /      | Toggle Comment    |
 
-
-
-
-## Test Data Table
-
+**Test Data Table**
 
 | Shortcut Keys     | Description            |
 |-------------------|------------------------|
@@ -66,11 +52,7 @@
 | Ctrl + Minus      | Remove row           |           
 | Left Double Click | Edit header/ cell data |
 
-
-
-
-## Common
-
+**Common**
 
 | Shortcut Keys | Description |
 |---------------|-------------|
@@ -80,11 +62,7 @@
 | Ctrl + C      | Copy        |
 | Ctrl + V      | Paste       |
 
-
-
-
-## Help
-
+**Help**
 
 | Shortcut Keys | Description              |
 |---------------|--------------------------|
@@ -93,11 +71,7 @@
 | Shift +F3     | To go to previous search |           
 | F5            | Reload                   |
 
-
-
-
-## Mobile Spy
-
+**Mobile Spy**
 
 | Shortcut Keys  | Description                                |
 |----------------|--------------------------------------------|
@@ -108,11 +82,7 @@
 | Ctrl + Alt + L | Load the mapped View from Selected Page    |           
 | Ctrl + o       | Load a View from a selected file           |  
 
-
-
-
-## Others
-
+**Others**
 
 | Shortcut Keys    | Description               |
 |------------------|---------------------------|
