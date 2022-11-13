@@ -6,7 +6,7 @@
 
 ## Shortcuts
 
-### File Menu
+**File Menu**
 
 
 | Shortcut Keys    | Description              |
@@ -16,10 +16,7 @@
 | Ctrl +Shift+ S   | Save All                 |           
 | F1               | Open Help File           |
 
-
-
-
-## Launch Utilities
+**Launch Utilities**
 
 
 | Shortcut Keys  | Description                                 |
