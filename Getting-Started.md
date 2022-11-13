@@ -1,6 +1,6 @@
 ## **Contents**
 * [Shortcuts](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Shortcuts)
-* [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Webactions)
+* [Web-Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Web-Actions)
 * [Web-Service Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Webservice-actions)
 * [Mobile](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Mobile)
 
@@ -91,7 +91,7 @@
 | Ctrl+ Alt + S    | Open Run settings         |           
 
 
-## Web Actions
+## Web-Actions
 ### **<u>Basic</u>**
 
 * **Set**
