@@ -1,2 +1,2 @@
 * [Home](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Home)
-* [Getting Started](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/GettingStarted)
+* [Getting Started](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started)
