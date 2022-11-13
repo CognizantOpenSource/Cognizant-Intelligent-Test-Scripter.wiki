@@ -3424,7 +3424,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 ## Gesture
 
-### swipeRight
+**swipeRight**
 
 
 **Description**: This function will swipe right (from left)
@@ -3447,7 +3447,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 
 
-### swipeLeft
+**swipeLeft**
 
 
 **Description**: This function will swipe left (from right)
@@ -3467,7 +3467,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 
 
-### swipeDown
+**swipeDown**
 
 **Description**: This function will swipe down (from Top).
 
@@ -3486,7 +3486,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 
 
-### swipeUp
+**swipeUp**
 
 **Description**: This function will swipe up (from bottom)
 
@@ -3508,7 +3508,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 ## Basic
 
-### tap
+**tap**
 
 
 **Description**:  Convenience method for tapping the center of an element on the screen
@@ -3529,7 +3529,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
  
 
 
-### tapAt
+**tapAt**
 
 
 **Description**: Convenience method for tapping a position on the screen
@@ -3549,7 +3549,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 
 
-### zoom
+**zoom**
 
 
 **Description**: Convenience method for zooming in on an element on the screen. "zooming in" refers to the action of two appendages pressing the screen and sliding away from each other.
@@ -3564,7 +3564,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 
 
-### pinch
+**pinch**
 
 
 **Description**: Convenience method for pinching an element on the screen. "pinching" refers to the action of two appendages pressing the screen and sliding towards each other.
@@ -3580,7 +3580,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 
 
-### toggleLocationServices
+**toggleLocationServices**
 
 
 **Description**:  This function will toggle location Services from your settings.
@@ -3594,7 +3594,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 
 
 
-### zoomAt
+**zoomAt**
 
 
 **Description**: This function will zoom at the user-provided location.
@@ -3614,7 +3614,7 @@ The x,y coordinates are given in the input column
 
 
 
-### pinchAt
+**pinchAt**
 
 
 **Description**: This function will pinch at the user-provided location.
@@ -3633,7 +3633,7 @@ The x,y coordinates are given in the input column
 
 
 
-### lockScreen
+**lockScreen**
 
 
 **Description**: This function will lock the device (bring it to the lock screen) for a given number of seconds
@@ -3651,7 +3651,7 @@ The x,y coordinates are given in the input column
 
 
 
-### switchContext
+**switchContext**
 
 
 **Description**: This function will switch context of the driver
@@ -3669,7 +3669,7 @@ The x,y coordinates are given in the input column
 
 
 
-### launchApp
+**launchApp**
 
 
 **Description**: This function will launch the application which was provided in the emulator Capabilities when creating session.
@@ -3683,7 +3683,7 @@ The x,y coordinates are given in the input column
 
 
 
-### installApp
+**installApp**
 
 
 **Description**: This function will install an application on the mobile device.
@@ -3700,7 +3700,7 @@ The x,y coordinates are given in the input column
 
 
 
-### hideKeyboard
+**hideKeyboard**
 
 
 **Description**: This function will hide the software keyboard .
@@ -3714,7 +3714,7 @@ The x,y coordinates are given in the input column
 
 
 
-### resetApp
+**resetApp**
 
 
 **Description**:This function will reset the currently running application (given in emulator Capabilities) for the current session. 
@@ -3728,7 +3728,7 @@ The x,y coordinates are given in the input column
 
 
 
-### clear
+**clear**
 
 
 **Description**: This function is used to clear the object's text
@@ -3742,7 +3742,7 @@ The x,y coordinates are given in the input column
 
 
 
-### openNotifications
+**openNotifications**
 
 
 **Description**: This function opens the notification view in the device.
@@ -3758,7 +3758,7 @@ The x,y coordinates are given in the input column
 
 ## Key Actions
 
-### mobile_back
+**mobile_back**
 
 
 **Description**: This action is used to traverse back to the previous page.
@@ -3772,7 +3772,7 @@ The x,y coordinates are given in the input column
 
 
 
-### settings
+**settings**
 
 
 **Description**:  MakThis function will press settings key [Android]
@@ -3786,7 +3786,7 @@ The x,y coordinates are given in the input column
 
 
 
-### search
+**search**
 
 
 **Description**: This function will press Search key
@@ -3800,7 +3800,7 @@ The x,y coordinates are given in the input column
 
 
 
-### enter
+**enter**
 
 
 **Description**: This function will press the Enter key [Android].
@@ -3814,7 +3814,7 @@ The x,y coordinates are given in the input column
 
 
 
-### menu
+**menu**
 
 
 **Description**: This function will press the Menu key [Android].
@@ -3829,7 +3829,7 @@ The x,y coordinates are given in the input column
 
 
 
-### home
+**home**
 
 
 **Description**: This function will press the Home key [Android].
@@ -3843,7 +3843,7 @@ The x,y coordinates are given in the input column
 
 
 
-### setKey
+**setKey**
 
 
 **Description**: This function will press the given key [Android]
