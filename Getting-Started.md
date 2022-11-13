@@ -94,7 +94,7 @@
 ## Web Actions
 ### **<u>Basic</u>**
 
-**Set**
+* **Set**
 
 **Description**: This function is used to enter data in an object.
 
@@ -110,7 +110,7 @@
 
 Inputs in the Input column can be either **hardcoded** (in this case the data is preceded by a "**@**"), passed from the data sheet (**datasheet name : column name**) or passed from a variable value (**%variable name%**), as given in the above example.
 
-**Click**
+* **Click**
 
 **Description**: This function is used to perform click operation on an object.
 
