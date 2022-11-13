@@ -1,3 +1,2 @@
-[Shortcuts](Shortcuts.md)
-[Web Actions](Webactions.md)
 [Shortcuts](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Shortcuts)
+[Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/webactions)
