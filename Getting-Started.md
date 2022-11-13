@@ -1,4 +1,4 @@
-**# Contents**
+# **Contents**
 * [Shortcuts](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Shortcuts)
 * [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Webactions)
 * [Web-Service Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Webservice-actions)
