@@ -121,7 +121,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     |              |           |
 
 
-**rightClick**
+* **rightClick**
 
 **Description**: This function is used to perform right click operation on an object or in the browser.
 
@@ -132,7 +132,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser    |              |           |
 | Object	 |              |			|  
 
-**SubmitIfExists**
+* **SubmitIfExists**
 
 **Description**: This function will check if an object exists. If the object exists, it will submit else it will ignore that step.
 
@@ -142,7 +142,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |              |           |
 
-**RestartBrowser**
+* **RestartBrowser**
 
 **Description**:  This function is used to restart browser.
 
@@ -152,7 +152,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |              |           |
 
-**changeWaitTime**
+* **changeWaitTime**
 
 **Description**: This function is used to change the default wait time(Default 10 sec). 
 .The default wait time for all the wait actions defined after **changeWaitTime** action will be the same as defined in the **changeWaitTime** action.
@@ -167,7 +167,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**setElementTimeOut**
+* **setElementTimeOut**
 
 **Description**: This function is used to change the default timeout for Cognizant Intelligent Test Scripter's Object finding logic.(Default 10 second). The same action needs to be called with the default time (10 sec) as parameter when there is a need to switch to the default time for the succeeding steps.
 
@@ -181,7 +181,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**setBrowserSize**
+* **setBrowserSize**
 
 **Description**: This function will Set the browser size
 
@@ -195,7 +195,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**clickIfExists**
+* **clickIfExists**
 
 **Description**:  This function will check if an element exists. If the element exists, it will click the element, else it will ignore that step.
 
@@ -205,7 +205,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**SetIfExists**
+* **SetIfExists**
 
 **Description**: This function will check if an element exists. If the element exists, data will be set for that element or that step will be ignored.
 
@@ -219,7 +219,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-**setAndCheck**
+* **setAndCheck**
 
 **Description**: This function is used to enter data in object and check if the element's value matches with the entered value.
 
@@ -233,7 +233,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-**setEncrypted**
+* **setEncrypted**
 
 **Description**: This function is used to enter encrypted data to the object specified
 
@@ -248,7 +248,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 
 > **Note**: If the data is passed from a data sheet, the data in the datasheet should be encrypted
 
-**filler**
+* **filler**
 
 **Description**: This is an empty action (does nothing), useful in some cases like looping/debugging.
 
@@ -258,7 +258,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser    |        |           |
 
-**StartBrowser**
+* **StartBrowser**
 
 **Description**: This function is used to start a specified browser.
 
@@ -272,7 +272,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**StopBrowser**
+* **StopBrowser**
 
 **Description**: This function is used to stop the current browser
 
@@ -282,7 +282,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**AddVar**
+* **AddVar**
 
 **Description**: This function is used to add a user-defined variable with a desired value and the scope of this variable is till the end of the test case in which it is defined
 
@@ -298,7 +298,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |   %Variable%        |
 | Browser     | %dynamicVar% |  %Variable%         |
 
-**AddGlobalVar**
+* **AddGlobalVar**
 
 **Description**: Same as **AddVar** but scope is till the end of the test set execution. 
 
@@ -314,7 +314,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column | %Variable%  |
 | Browser     | %dynamicVar% | %Variable%  |
 
-**clear**
+* **clear**
 
 **Description**: This function is used to clear the object's text
 
@@ -324,7 +324,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |   |
 
-**moveTo**
+* **moveTo**
 
 **Description**: Move the browser view to the specified element.
 
@@ -334,7 +334,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |   |
 
-**Open**
+* **Open**
 
 **Description**: This function will open the URL provided by the user in the default browser
 
@@ -348,7 +348,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**highlight**
+* **highlight**
 
 **Description**:  Make a rectangular border around the element
 
@@ -365,7 +365,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 
 ### **<u>Verify Element</u>**
 
-**verifyElementNotPresent**
+* **verifyElementNotPresent**
 
 **Description**: This function will check if the specified element is not present in the web page ie. In the DOM .
 
@@ -375,7 +375,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**verifyElementNotSelected**
+* **verifyElementNotSelected**
 
 **Description**: This function will check if the specified element is not selected.
 
@@ -385,7 +385,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |              |           |
 
-**verifyElementNotDisplayed**
+* **verifyElementNotDisplayed**
 
 **Description**: This function will verify if the element is not displayed.
 
@@ -395,7 +395,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |              |           |
 
-**verifyElementNotEnabled**
+* **verifyElementNotEnabled**
 
 **Description**:  This function will check if the specified element is not enabled
 
@@ -405,7 +405,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |              |           |
 
-**verifyElementDisplayed**
+* **verifyElementDisplayed**
 
 **Description**: This function will check if the object is displayed on web page.
 
@@ -415,7 +415,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**verifyHSrollBarPresent**
+* **verifyHSrollBarPresent**
 
 **Description**: This function will check if the horizontal scrollbar is present.
 
@@ -425,7 +425,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**verifyHSrollBarNotPresent**
+* **verifyHSrollBarNotPresent**
 
 **Description**: This function will check if the horizontal scrollbar is not present.
 
@@ -435,7 +435,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**verifyVSrollBarPresent**
+* **verifyVSrollBarPresent**
 
 **Description**:  This function will check if the vertical scrollbar is present.
 
@@ -445,7 +445,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**verifyVSrollBarNotPresent**
+* **verifyVSrollBarNotPresent**
 
 **Description**: This function will check if the vertical scrollbar is not present.
 
@@ -455,7 +455,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**verifyElementPresent**
+* **verifyElementPresent**
 
 **Description**: This function will check if the specified element is present in the web page ie) in the DOM.
 
@@ -465,7 +465,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**verifyElementSelected**
+* **verifyElementSelected**
 
 **Description**: This function will check if the element is selected.
 
@@ -475,7 +475,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**verifyElementEnabled**
+* **verifyElementEnabled**
 
 **Description**: This function will check if the element is enabled.
 
@@ -485,7 +485,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object    |        |           |
 
-**verifyPageSource**
+* **verifyPageSource**
 
 **Description**: This function will check if the page source content of the current page is matching with the expected page source content provided by the user.
 
@@ -501,7 +501,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 
 ### **<u>Browser Utility</u>**
 
-**maximize**
+* **maximize**
 
 **Description**:This function is used for maximizing the browser window.
 
@@ -511,7 +511,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**authenticate**
+* **authenticate**
 
 **Description**:This function is used for handing the authentication window. Supports IE only. If executed for other browsers the script will fail. You can skip this by setting **optional** value in the Condition field.
 
@@ -528,7 +528,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 
 ### **<u>By Label</u>**
 
-**setInputByLabel**
+* **setInputByLabel**
 
 **Description**: This function will set an input element, with the given data,  that is adjacent to the provided label element.
 
@@ -540,7 +540,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-**clickInputByLabel**
+* **clickInputByLabel**
 
 **Description**: This function will click an input element that is adjacent to the provided label element.
 
@@ -550,7 +550,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**clickInputByText**
+* **clickInputByText**
 
 **Description**: This function will click an input element that is adjacent to the provided text 
 
@@ -564,7 +564,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**submitInputByLabel**
+* **submitInputByLabel**
 
 **Description**: This function will submit input element adjacent to the provided label element.
 
@@ -574,7 +574,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |       |           |
 
-**assertElementTextContainsByLabel**
+* **assertElementTextContainsByLabel**
 
 **Description**: This function will check if the text of the input element adjacent to provided label element contains the given text(in the Input Column) 
 
@@ -588,7 +588,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-**assertElementTextByLabel**
+* **assertElementTextByLabel**
 
 **Description**:  This function will check if the text of the input element adjacent to provided label element equals the given text(in the Input Column)
 
@@ -602,7 +602,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 
 ### **<u>Verifications</u>**
 
-**verifyVariableFromDataSheet**
+* **verifyVariableFromDataSheet**
 
 **Description**: This function will validate the value of a given variable against data in a datasheet cell.
 
@@ -616,7 +616,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     | sheet:column       | 	%variable%          |
 
-**verifyCookiePresent**
+* **verifyCookiePresent**
 
 **Description**: This function will check if the cookie is present. Search will occur based on the cookie name.
 
@@ -630,7 +630,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**verifyCookieByName**
+* **verifyCookieByName**
 
 **Description**: This function will search for the cookie by name and then compare the cookie value with the user-provided value.
 
@@ -644,7 +644,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-**verifyAlertText**
+* **verifyAlertText**
 
 **Description**: This function will match the alert text with the expected value.
 
@@ -658,7 +658,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**verifyAlertPresent**
+* **verifyAlertPresent**
 
 **Description**:This function will verify the presence of an alert.
 
@@ -668,7 +668,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**verifyVariable**
+* **verifyVariable**
 
 **Description**:  This function will check if the stored variable value matches the expected value.
 
@@ -680,7 +680,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     | @value        |           |
 
-**verifyTextPresentInPage**
+* **verifyTextPresentInPage**
 
 **Description**: This function will search for the text inside html tag of the page.
 
@@ -696,7 +696,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 
 ### **<u>Wait for</u>**
 
-**waitForElementToBeVisible**
+* **waitForElementToBeVisible**
 
 **Description**:  This function will wait till the element is visible on the screen
 
@@ -708,7 +708,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |     Time in seconds      |
 
-**waitForElementToBeInVisible**
+* **waitForElementToBeInVisible**
 
 **Description**: This function will wait till the element becomes invisible.
 
@@ -720,7 +720,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |        Time in seconds     |
 
-**waitForElementToBeClickable**
+* **waitForElementToBeClickable**
 
 **Description**: This function will wait till the element becomes clickable.
 
@@ -732,7 +732,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |        Time in seconds     |
 
-**waitForElementToBeSelected**
+* **waitForElementToBeSelected**
 
 **Description**: This function will wait till the element is selected
 
@@ -744,7 +744,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |        |        Time in seconds     |
 
-**waitForElementToContainText**
+* **waitForElementToContainText**
 
 **Description**: This function will wait till the element contains the given text
 
@@ -760,7 +760,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     | Sheet:Column |  Time in seconds          |
 | Object     | %dynamicVar% |   Time in seconds         |
 
-**waitForElementToContainValue**
+* **waitForElementToContainValue**
 
 **Description**:  This function will wait till the element contains the given value
 
@@ -776,7 +776,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     | Sheet:Column |  Time in seconds          |
 | Object     | %dynamicVar% |   Time in seconds         |
 
-**waitForElementToBePresent**
+* **waitForElementToBePresent**
 
 **Description**: This function will wait till the element loads in the DOM.
 
@@ -788,7 +788,7 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser    |              | 	Time in seconds          |
 
-**waitForFrameAndSwitch**
+* **waitForFrameAndSwitch**
 
 **Description**:  This function will wait for the frame to be available and switch to it.
 
@@ -807,7 +807,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 | Browser     |   frame id or name or index     |   Time in seconds  (optional)|
 |Frame itself as an element| |Time in seconds  (optional)|
 
-**waitForPageLoaded**
+* **waitForPageLoaded**
 
 **Description**: This function will wait till the page is loaded. **Note: This is not for Ajax calls**
 
@@ -819,7 +819,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 |------------|--------------|-----------|
 | Browser     |        |   Time in seconds        |
 
-**waitForAlertPresent**
+* **waitForAlertPresent**
 
 **Description**:  This function will wait for alert to appear on the page.
 
@@ -831,7 +831,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 |------------|--------------|-----------|
 | Browser     |        |   Time in seconds        |
 
-**waitForTitleToBe**
+* **waitForTitleToBe**
 
 **Description**:  This function will wait till the title of the page matches with the given text.
 
@@ -848,7 +848,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 | Browser     | %dynamicVar% |     Time in seconds       |
 
 
-**waitForTitleToContain**
+* **waitForTitleToContain**
 
 **Description**:  This function will wait till the title of the page has the given text.
 
@@ -864,7 +864,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 | Browser     | Sheet:Column |  Time in seconds          |
 | Browser     | %dynamicVar% |     Time in seconds       |
 
-**waitTillCustomScript**
+* **waitTillCustomScript**
 
 **Description**:   This function will wait till the given javascript condition returns true. It is applicable only for JavaScript functions that return a boolean value.
 
@@ -880,7 +880,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 | Browser     | Sheet:Column |  Time in seconds          |
 | Browser     | %dynamicVar% |     Time in seconds       |
 
-**clickAndWait**
+* **clickAndWait**
 
 **Description**: This function is used for clicking and waiting for the page to be loaded.
 
@@ -890,7 +890,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**waitForElementSelectionToBeTrue**
+* **waitForElementSelectionToBeTrue**
 
 **Description**:  This function will wait till the element selection becomes true
 
@@ -902,7 +902,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 |------------|--------------|-----------|
 | Object     |        | Time in seconds          |
 
-**waitForElementSelectionToBeFalse**
+* **waitForElementSelectionToBeFalse**
 
 **Description**: This function will wait till the element selection becomes false.
 
@@ -918,7 +918,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 
 To switch to a new frame, you can either go for these actions or you can set the frame id or name under the frame property of your object in the UI of the tool.
 
-**switchToFrameByIndex**
+* **switchToFrameByIndex**
 
 **Description**:  This function is used for switching control to a frame by given index.
 
@@ -932,7 +932,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |          |
 
-**switchToWindowByTitle**
+* **switchToWindowByTitle**
 
 **Description**:   This function is used for switching control to a window by  given title.
 
@@ -946,7 +946,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |          |
 
-**switchToWindowByIndex**
+* **switchToWindowByIndex**
 
 **Description**:  This function is used for switching control to a window by  given index.
 
@@ -960,7 +960,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-**switchToFrame**
+* **switchToFrame**
 
 **Description**:  This function is used for switching control to  frame with id or name specified.
 
@@ -974,7 +974,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-**switchToWindowByTitleStartsWith**
+* **switchToWindowByTitleStartsWith**
 
 **Description**: This function is used for switching control to another window whose title begins with the provided data.
 
@@ -988,7 +988,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-**switchToWindowByTitleContains**
+* **switchToWindowByTitleContains**
 
 **Description**: This function is used for switching control to another window whose title has the provided data.
 
@@ -1002,7 +1002,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-**switchToWindowByTitleEndsWith**
+* **switchToWindowByTitleEndsWith**
 
 **Description**: This function is used for switching control to another window whose title ends with the provided data
 
@@ -1016,7 +1016,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-**switchToWindowByTitleMatches**
+* **switchToWindowByTitleMatches**
 
 **Description**: This function is used for switching control to another window whose title matches with the provided data (can use regex also). 
 
@@ -1030,7 +1030,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-**switchToDefaultContent**
+* **switchToDefaultContent**
 
 **Description**:  This function is used for switching control to the default window.
 
@@ -1040,7 +1040,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**createAndSwitchToWindow**
+* **createAndSwitchToWindow**
 
 **Description**:  This function is used to create a new window and then for switching control to the newly created window.
 
@@ -1055,7 +1055,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |        |
 | Browser     | %dynamicVar% |         |
 
-**closeAndSwitchToWindow**
+* **closeAndSwitchToWindow**
 
 **Description**:  This function will close the current window and switch back to the default window.
 
@@ -1067,7 +1067,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>Drop down</u>**
 
-**selectByIndex**
+* **selectByIndex**
 
 **Description**:  This function will select an option from a drop down whose index matches the given index.
 
@@ -1081,7 +1081,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**deSelectAll**
+* **deSelectAll**
 
 **Description**:  This function will clear all the selected entries. This is only valid when there is support for multiple selections in the drop down.
 
@@ -1091,7 +1091,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |       |          |
 
-**selectByVisibleText**
+* **selectByVisibleText**
 
 **Description**:  This function will select an option from a drop down whose visible text matches the given text.
 
@@ -1105,7 +1105,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**selectMultipleByText**
+* **selectMultipleByText**
 
 **Description**:  This function will select all options that display the text matching the given text.
 
@@ -1119,7 +1119,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**selectMultipleByValue**
+* **selectMultipleByValue**
 
 **Description**:  This function will select all options that have value matching the given value.
 
@@ -1133,7 +1133,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**selectByValue**
+* **selectByValue**
 
 **Description**:  This function will select an option from a drop down whose value ('value' attribute of option HTML tag) matches the given value.
 
@@ -1147,7 +1147,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**selectMultipleByIndex**
+* **selectMultipleByIndex**
 
 **Description**:  This function will select all multiple options that have index matching the given set of indices.
 
@@ -1161,7 +1161,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**deSelectByVisibleText**
+* **deSelectByVisibleText**
 
 **Description**:  This function will de-select an option that displays text matching the given text.
 
@@ -1175,7 +1175,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**deSelectByValue**
+* **deSelectByValue**
 
 **Description**:  This function will de-select an option that has value matching the given value.
 
@@ -1189,7 +1189,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**deSelectByIndex**
+* **deSelectByIndex**
 
 **Description**:  This function will de-select an option that has index matching the given index.
 
@@ -1203,7 +1203,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**assertSelectContains**
+* **assertSelectContains**
 
 **Description**: This function will assert if the selected element from the drop down matches the user-specified input.
 
@@ -1217,7 +1217,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**selectValueFromUnorderedList**
+* **selectValueFromUnorderedList**
 
 **Description**:  This function will select the value based on the visible text from an unordered list.
 
@@ -1231,7 +1231,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**selectIndexFromUnorderedList**
+* **selectIndexFromUnorderedList**
 
 **Description**:  This function will select the value from an unordered list based on the index.
 
@@ -1245,7 +1245,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**deSelectMultipleByText**
+* **deSelectMultipleByText**
 
 **Description**:  This function will deselect all options that display text matching the given text.
 
@@ -1259,7 +1259,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**deSelectMultipleByValue**
+* **deSelectMultipleByValue**
 
 **Description**:  This function will de-select all options that has value matching the given values.
 
@@ -1273,7 +1273,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**deSelectMultipleByIndex**
+* **deSelectMultipleByIndex**
 
 **Description**:  This function will de-select all options that has index matching the given indices. This is done by examining the "index" attribute of an element, and not merely by counting.If there is no index attribute used then option identified by the count
 
@@ -1287,7 +1287,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**selectAll**
+* **selectAll**
 
 **Description**:   This function will select all options from a select element.
 
@@ -1300,7 +1300,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>Table</u>**
 
-**getCellValue**
+* **getCellValue**
 
 **Description**:   This function is used to get data from the desired cell of the web table and store it in a user-defined variable.
 
@@ -1312,7 +1312,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-**getColCount**
+* **getColCount**
 
 **Description**:   This function is used to count the number of columns in a desired row in a web table and store it in a user-defined variable.
 
@@ -1324,7 +1324,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-**getRowNumber**
+* **getRowNumber**
 
 **Description**:   This function is used to get the number of the row of the desired data in a web table and store it in a user-defined variable.
 
@@ -1336,7 +1336,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-**getColNumber**
+* **getColNumber**
 
 **Description**:  This function is used to get the column number of the desired data in a web table and store it in a user-defined variable.
 
@@ -1348,7 +1348,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-**getRowCount**
+* **getRowCount**
 
 **Description**:   This function is used to count the number of rows in a web table and store it in a user-defined variable.
 
@@ -1364,7 +1364,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>Relative Command</u>**
 
-**set_Relative**
+* **set_Relative**
 
 **Description**:   This function will set data in an element based on the property of its parent (Useful when a page has objects with similar properties but their parents are unique).
 
@@ -1376,7 +1376,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**click_Relative**
+* **click_Relative**
 
 **Description**:   This function will click an element based on the property of its parent (Useful when a page has objects with similar properties but their parents are unique)
 
@@ -1388,7 +1388,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>Dynamic Object</u>**
 
-**setglobalObjectProperty**
+* **setglobalObjectProperty**
 
 **Description**:   This function is used to customize all objects’ property based on the requirement at runtime.User can give his desired value as an input which will replace the matching condition in the object's property. **For more details, please refer to Help>Faq>Dynamic Object Handling>How to change Object property at runtime? **
 
@@ -1404,7 +1404,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |      %var%       |
 | Browser     | %dynamicVar% |      %var%      |
 
-**setObjectProperty**
+* **setObjectProperty**
 
 **Description**:  This function is used to customize any object property based on the requirement during the runtime. User can give a desired value as an input which will replace the matching condition in the object property. **For more details, refer to: Help>Faq>Dynamic Object Handling>How to change Object property at runtime?**
 
@@ -1422,7 +1422,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>Checkbox</u>**
 
-**uncheck**
+* **uncheck**
 
 **Description**:  This function will uncheck the specified check box.
 
@@ -1432,7 +1432,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
-**checkAllCheckBoxes**
+* **checkAllCheckBoxes**
 
 **Description**:  This function will check all the checkboxes on a page.
 
@@ -1442,7 +1442,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |          |
 
-**check**
+* **check**
 
 **Description**:  This function will check the specified checkbox element.
 
@@ -1454,7 +1454,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>JS Commands</u>**
 
-**clickByJS**
+* **clickByJS**
 
 **Description**:  This function will use JavaScript to click an object (useful when selenium functions do not work).
 
@@ -1464,7 +1464,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
-**setByJS**
+* **setByJS**
 
 **Description**:  This function will use JavaScript to set data in an object (useful when selenium functions do not work).
 
@@ -1478,7 +1478,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**setEncryptedByJS**
+* **setEncryptedByJS**
 
 **Description**:  This function will use JavaScript to set encrypted data in an object (useful when selenium functions do not work).
 
@@ -1492,7 +1492,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-**clearByJS**
+* **clearByJS**
 
 **Description**:  This function will use JavaScript to clear an objects text content  (useful when selenium functions do not work).
 
@@ -1502,7 +1502,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
-**selectByJS**
+* **selectByJS**
 
 **Description**: This function is used to select a given option from a drop down and is useful when selenium functions do not work.  
 
@@ -1514,7 +1514,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-**assertInsideBounds**
+* **assertInsideBounds**
 
 **Description**: To function is used to check if the given object is inside the boundary.
 
@@ -1524,7 +1524,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
-**executeEval**
+* **executeEval**
 
 **Description**: This function is used to execute the JavaScript commands 
 
@@ -1540,7 +1540,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>AssertElement</u>**
 
-**assertElementNotPresent**
+* **assertElementNotPresent**
 
 **Description**: This function will check if the specified element is not present in the web page ie. In the DOM itself.
 
@@ -1550,7 +1550,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**assertElementNotSelected**
+* **assertElementNotSelected**
 
 **Description**:  This function will check if the specified element is not selected
 
@@ -1560,7 +1560,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |              |           |
 
-**assertElementNotDisplayed**
+* **assertElementNotDisplayed**
 
 **Description**: This function will check if the specified element is not displayed.
 
@@ -1570,7 +1570,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |              |           |
 
-**assertElementNotEnabled**
+* **assertElementNotEnabled**
 
 **Description**:  This function will check if the specified element is not enabled.
 
@@ -1580,7 +1580,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |              |           |
 
-**assertElementDisplayed**
+* **assertElementDisplayed**
 
 **Description**:  This function will check if the object is displayed on web page.
 
@@ -1590,7 +1590,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**assertHScrollBarPresent**
+* **assertHScrollBarPresent**
 
 **Description**: This function will check if horizontal scrollbar is present.
 
@@ -1600,7 +1600,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**assertHScrollBarNotPresent**
+* **assertHScrollBarNotPresent**
 
 **Description**: This function will check if horizontal scrollbar is not present.
 
@@ -1610,7 +1610,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**assertVScrollBarPresent**
+* **assertVScrollBarPresent**
 
 **Description**:   This function will check if vertical scrollbar is present.
 
@@ -1620,7 +1620,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**assertVScrollBarNotPresent**
+* **assertVScrollBarNotPresent**
 
 **Description**: This function will check if vertical scrollbar is not present.
 
@@ -1630,7 +1630,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**assertElementPresent**
+* **assertElementPresent**
 
 **Description**:  This function will check if specified element is present in the web page ie. In the DOM of the page
 
@@ -1640,7 +1640,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**assertElementSelected**
+* **assertElementSelected**
 
 **Description**: This function will check if the element is selected.
 
@@ -1650,7 +1650,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**assertElementEnabled**
+* **assertElementEnabled**
 
 **Description**: This function will check if the element is enabled.
 
@@ -1660,7 +1660,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object    |        |           |
 
-**assertPageSource**
+* **assertPageSource**
 
 **Description**: This function will check if the page source content of the current page is matching with the expected page source content provided by the user.
 
@@ -1676,7 +1676,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 ### **<u>Common methods</u>**
 
-**refreshDriver**
+* **refreshDriver**
 
 **Description**: This function will refresh the current web page.
 
@@ -1686,7 +1686,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**forward**
+* **forward**
 
 **Description**:  This function is used for navigating forward to next page.
 
@@ -1696,7 +1696,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**submit**
+* **submit**
 
 **Description**:  This function will Submit an element.
 
@@ -1706,7 +1706,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**dragElement**
+* **dragElement**
 
 **Description**: This function will drag the specified element(under Object column) which can be later dropped on to other element by using **dropElement**.
 
@@ -1716,7 +1716,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**dropElement**
+* **dropElement**
 
 **Description**: This function will drop the element which is dragged by using **dragElement** over the object specified here.
 
@@ -1726,7 +1726,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**dragAndDropBy**
+* **dragAndDropBy**
 
 **Description**: This function will drag and drop an object by specified coordinates in the input column. 
 
@@ -1740,7 +1740,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-**addCookie**
+* **addCookie**
 
 **Description**:  This function will add a cookie defined in the input column.
 
@@ -1754,7 +1754,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**back**
+* **back**
 
 **Description**: This function is used for navigating to the previous page.
 
@@ -1764,7 +1764,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**pause**
+* **pause**
 
 **Description**:This function is used for giving a pause (Thread.sleep) in execution.
 
@@ -1778,7 +1778,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**doubleClickElement**
+* **doubleClickElement**
 
 **Description**: This function will double-click on an object.
 
@@ -1788,7 +1788,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**mouseOverElement**
+* **mouseOverElement**
 
 **Description**: This function will perform the mouse over action on the object.
 
@@ -1798,7 +1798,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**dragToAndDropElement**
+* **dragToAndDropElement**
 
 **Description**: This function is used to perform drag and drop operation. Specify the object which you want to drag, in the 'Object' column and specify the object on which you want to drop ,in the 'input' column.
 
@@ -1810,7 +1810,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |           |
 
-**releaseElement**
+* **releaseElement**
 
 **Description**:  This function is used to release the element held by **clickAndHoldElement**
 
@@ -1820,7 +1820,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |           |
 
-**saveScreenshot**
+* **saveScreenshot**
 
 **Description**: This function will capture the screenshot and save in the specific location.
 
@@ -1832,7 +1832,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     | @value       |           |
 
-**takeScreenshot**
+* **takeScreenshot**
 
 **Description**:  This function will take a screenshot
 
@@ -1842,7 +1842,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-**saveElementScreenshot**
+* **saveElementScreenshot**
 
 **Description**: This function will take a screenshot of the web element and save it in the location specified under the Input column. If no location is specified then the default location is **your project folder\ObjectRepository\Pagename\objectname**.
 
@@ -1857,7 +1857,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Object     |  @File destination(optional)     |           |
 | Browser     |  @PageName from the object repository     |           |
 
-**storeCurrentUrl**
+* **storeCurrentUrl**
 
 **Description**:  This function will store the current URL into a user defined variable.
 
@@ -1869,7 +1869,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Browser     | %dynamicVar% |           |
 
-**storeTextinDataSheet**
+* **storeTextinDataSheet**
 
 **Description**: This Function will store the element's text into respective column of a given datasheet.
 
@@ -1883,7 +1883,7 @@ This function can also be used to save screenshots for the entire set of page ob
 
 **Note**: Ensure that your data sheet doesn't contain column names with spaces.
 
-**storeTextPresent**
+* **storeTextPresent**
 
 **Description**: This function will check if the element has expected text and store the flag 'True' or 'False' in the variable.
 
@@ -1899,7 +1899,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Object     |  Sheet:Column |       %var%     |
 | Object     |  %dynamicVar%  |      %var%      |
 
-**storePageSource**
+* **storePageSource**
 
 **Description**: This function will store the page source content into a user-defined variable.
 
@@ -1911,7 +1911,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Browser     |    %variable name%     |           |
 
-**storeElementSelected**
+* **storeElementSelected**
 
 **Description**:  This function will check if the element is selected and store the flag 'True' or 'False' in the variable.
 
@@ -1923,7 +1923,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Object     |    %variable name%     |           |
 
-**storeElementAttribute**
+* **storeElementAttribute**
 
 **Description**:  This function will store the element's attribute value into a user-defined variable.
 
@@ -1939,7 +1939,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Object     |  Sheet:Column |       %var%    |
 | Object     |  %dynamicVar%  |    %var%       |
 
-**storeElementValue**
+* **storeElementValue**
 
 **Description**:   This function will store the element's ‘value‘ attribute into a user-defined variable.
 
@@ -1951,7 +1951,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Object     |    %variable name%     |           |
 
-**storeCookiePresent**
+* **storeCookiePresent**
 
 **Description**:   This function will check if the given cookie is present and store the flag 'True' or 'False' in the variable.
 
@@ -1967,7 +1967,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**storeCookieByName**
+* **storeCookieByName**
 
 **Description**:   This function will store the given cookie's value in the variable.
 
@@ -1981,7 +1981,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Browser     |    @value     |    %variable%       |
 
-**storeAlertText**
+* **storeAlertText**
 
 **Description**:   This function will store alert text into a user defined variable.
 
@@ -1995,7 +1995,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**storeAlertPresent**
+* **storeAlertPresent**
 
 **Description**:   This function will check if alert is present and store the flag 'True' or 'False' in a given variable.
 
@@ -2007,7 +2007,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Browser     |   %variable%      |           |
 
-**sendKeysToElement**
+* **sendKeysToElement**
 
 **Description**:  This function is used to perform keyboard events with respect to object.
 
@@ -2021,7 +2021,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Object     |  Sheet:Column |           |
 | Object     |  %dynamicVar%  |           |
 
-**sendKeysToWindow**
+* **sendKeysToWindow**
 
 **Description**:  This function is used to perform the keyboard actions with respect to window.
 
@@ -2035,7 +2035,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**deleteCookie**
+* **deleteCookie**
 
 **Description**:  This function will delete the cookie specified by the user.
 
@@ -2049,7 +2049,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**answerAlert**
+* **answerAlert**
 
 **Description**:  This function is used for switch control to alert and answer it.
 
@@ -2063,7 +2063,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**acceptAlert**
+* **acceptAlert**
 
 **Description**:  This function is used for switch control to alert and accept it.
 
@@ -2073,7 +2073,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-**dismissAlert**
+* **dismissAlert**
 
 **Description**:  This function is used to switch control to alert and  to dismiss it.
 
@@ -2083,7 +2083,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-**storeVariable**
+* **storeVariable**
 
 **Description**:  This function will store the given data (in the input column) into a user-defined variable.This function is same as **AddVar** action.
 
@@ -2099,7 +2099,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**storeVariableInDataSheet**
+* **storeVariableInDataSheet**
 
 **Description**:  This function will store the variable's value (as given in the condition column) in the given data sheet and data column
 
@@ -2113,7 +2113,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Browser     |  Sheet:Column |   %var%        |
 
-**storeTitle**
+* **storeTitle**
 
 **Description**:   This function will store the current web page title into a user-defined variable.
 
@@ -2127,7 +2127,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**storeText**
+* **storeText**
 
 **Description**:  This function will store the element's text into a user-defined variable.
 
@@ -2139,7 +2139,7 @@ This function can also be used to save screenshots for the entire set of page ob
 |------------|--------------|-----------|
 | Object     |  %dynamicVar%  |           |
 
-**storeEval**
+* **storeEval**
 
 **Description**:  Function to store a Javascript expression's value in a variable.
 
@@ -2159,7 +2159,7 @@ Now the value 50(a+b), will be stored in var.
 |------------|--------------|-----------|
 | Browser     |    @value     |    %var%       |
 
-**print**
+* **print**
 
 **Description**:  This function can be used for printing expected data in report.
 
@@ -2173,7 +2173,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**close**
+* **close**
 
 **Description**:  This function will close the selenium Web Driver.
 
@@ -2185,7 +2185,7 @@ Now the value 50(a+b), will be stored in var.
 
 ### **<u>Scroll</u>**
 
-**scrollHorizontallyTo**
+* **scrollHorizontallyTo**
 
 **Description**:  This function will scroll horizontally to a user defined position.
 
@@ -2199,7 +2199,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**scrollVerticallyTo**
+* **scrollVerticallyTo**
 
 **Description**:  This function will scroll vertically to a user defined position.
 
@@ -2213,7 +2213,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**scrollToBottom**
+* **scrollToBottom**
 
 **Description**:  This function will scroll to the bottom of the page
 
@@ -2223,7 +2223,7 @@ Now the value 50(a+b), will be stored in var.
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-**scrollTo**
+* **scrollTo**
 
 **Description**:  This function will scroll to a user specified position. 
 
@@ -2237,7 +2237,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**scrollToTop**
+* **scrollToTop**
 
 **Description**:  This function will scroll to the top of the page
 
@@ -2247,7 +2247,7 @@ Now the value 50(a+b), will be stored in var.
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-**scrollToLeft**
+* **scrollToLeft**
 
 **Description**:  This function will scroll to the left of the page
 
@@ -2257,7 +2257,7 @@ Now the value 50(a+b), will be stored in var.
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-**scrollToRight**
+* **scrollToRight**
 
 **Description**: This function will scroll to the right of the page
 
@@ -2269,7 +2269,7 @@ Now the value 50(a+b), will be stored in var.
 
 ### **<u>Assertions</u>**
 
-**assertTextPresentInPage**
+* **assertTextPresentInPage**
 
 **Description**:  This function will search for the expected text within the html tag of the page and assert the same
 
@@ -2283,7 +2283,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**assertVariable**
+* **assertVariable**
 
 **Description**:  This function will assert a stored variable's value with the value given by the user.
 
@@ -2297,7 +2297,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**assertCookiePresent**
+* **assertCookiePresent**
 
 **Description**: This function will assert the presence of a cookie by it's specified name and store the result in a variable.
 
@@ -2311,7 +2311,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |    %variable%       |
 | Browser     |  %dynamicVar%  |   %variable%        |
 
-**assertCookieByName**
+* **assertCookieByName**
 
 **Description**:  This function will assert the cookie's (the name of the cookie is given is specified in the input column) value with the one in the input column
 
@@ -2323,7 +2323,7 @@ Now the value 50(a+b), will be stored in var.
 |------------|--------------|-----------|
 | Browser     |    @data     |          |
 
-**assertAlertText**
+* **assertAlertText**
 
 **Description**:  This function will assert the text present in alert with the given text.
 
@@ -2337,7 +2337,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-**assertAlertPresent**
+* **assertAlertPresent**
 
 **Description**:  This function will assert the presence of an alert
 
@@ -2347,7 +2347,7 @@ Now the value 50(a+b), will be stored in var.
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-**assertEval**
+* **assertEval**
 
 **Description**:   This function will assert if the evaluated javascript expression equals the expected value provided.
 
@@ -2361,7 +2361,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |       |
 | Browser     |  %dynamicVar%  |          |
 
-**assertVariableFromDataSheet**
+* **assertVariableFromDataSheet**
 
 **Description**:   This function will check if the variable given in the condition column has a value equals to the value from the datasheet mentioned in the input column. 
 
@@ -2377,7 +2377,7 @@ Now the value 50(a+b), will be stored in var.
 
 ### **<u>Title</u>**
 
-**assertTitleIStartsWith**
+* **assertTitleIStartsWith**
 
 **Description**: This function will validate if the current page title begins with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2391,7 +2391,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**assertTitleEquals**
+* **assertTitleEquals**
 
 **Description**:  This function will validate if the title of the current page is equals the user-provided data.
 
@@ -2405,7 +2405,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-**assertTitleContains**
+* **assertTitleContains**
 
 **Description**:  This function will validate if the title of the current page has the user-provided data.
 
@@ -2419,7 +2419,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-**assertTitleStartsWith**
+* **assertTitleStartsWith**
 
 **Description**:   This function will validate if the title of the current page begins with the user-provided data.
 
@@ -2433,7 +2433,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-**assertTitleEndsWith**
+* **assertTitleEndsWith**
 
 **Description**:   This function will validate if the title of the current page ends with the user-provided data.
 
@@ -2447,7 +2447,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-**assertTitleMatches**
+* **assertTitleMatches**
 
 **Description**:   This function will validate if the title current page matches  the user-provided data. You can also use regular expression in the Input field.
 
@@ -2461,7 +2461,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-**assertTitleIEquals**
+* **assertTitleIEquals**
 
 **Description**:  This function will validate if the title of the current page is equals the user-provided data. This function will ignore case of user provided data.
 
@@ -2475,7 +2475,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-**assertTitleIContains**
+* **assertTitleIContains**
 
 **Description**:  This function will validate if the title of the current page contains the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2489,7 +2489,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-**assertTitleIEndsWith**
+* **assertTitleIEndsWith**
 
 **Description**:  This function will validate if the title of the current page ends with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2505,7 +2505,7 @@ Now the value 50(a+b), will be stored in var.
 
 ### **<u>Attribute</u>**
 
-**assertElementAttrEquals**
+* **assertElementAttrEquals**
 
 **Description**: This function will validate if specified attribute for an element is equal to the user-provided data.
 
@@ -2519,7 +2519,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrContains**
+* **assertElementAttrContains**
 
 **Description**:  This function will validate if the specified attribute for an element contains the user-provided data.
 
@@ -2533,7 +2533,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrStartsWith**
+* **assertElementAttrStartsWith**
 
 **Description**:   This function will validate if specified attribute for an element begins with the user-provided data.
 
@@ -2547,7 +2547,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrEndsWith**
+* **assertElementAttrEndsWith**
 
 **Description**:   This function will validate if specified attribute for an element ends with user provided data.
 
@@ -2561,7 +2561,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrMatches**
+* **assertElementAttrMatches**
 
 **Description**:    This function will validate if specified attribute for an element matches with the user-provided data. You can also use regular expression in the Input field.
 
@@ -2575,7 +2575,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrIEquals**
+* **assertElementAttrIEquals**
 
 **Description**:    This function will validate if specified attribute for an element is equals the user-provided data.This function will ignore case of the user-provided data.
 
@@ -2589,7 +2589,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrIContains**
+* **assertElementAttrIContains**
 
 **Description**:   This function will validate if specified attribute contains user-provided data.This function will ignore case of the user-provided data.
 
@@ -2603,7 +2603,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrIStartsWith**
+* **assertElementAttrIStartsWith**
 
 **Description**:    This function will validate if specified attribute for an element begins with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2617,7 +2617,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementAttrIEndsWith**
+* **assertElementAttrIEndsWith**
 
 **Description**:  This function will validate if specified attribute for an element ends with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2631,7 +2631,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**verifyElementAttribute**
+* **verifyElementAttribute**
 
 **Description**: This function will check if the value of the specified attribute of the element matches the user provided value.
 
@@ -2647,7 +2647,7 @@ Now the value 50(a+b), will be stored in var.
 
 ### **<u>Text</u>**
 
-**assertElementTextEquals**
+* **assertElementTextEquals**
 
 **Description**:  This function will validate if a specified element text is equal to the user-provided text.
 
@@ -2661,7 +2661,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextContains**
+* **assertElementTextContains**
 
 **Description**:  This function will check if an element text contains the expected text.
 
@@ -2675,7 +2675,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextStartsWith**
+* **assertElementTextStartsWith**
 
 **Description**:  This function will validate if specified element text starts with user provided data.
 
@@ -2689,7 +2689,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextEndsWith**
+* **assertElementTextEndsWith**
 
 **Description**:   This function will validate if the specified element text ends with user-provided data.
 
@@ -2703,7 +2703,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextMatches**
+* **assertElementTextMatches**
 
 **Description**:  This function will validate if a specified element text matches with the user-provided data. You can also use regular expression in the Input field .
 
@@ -2717,7 +2717,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextIEquals**
+* **assertElementTextIEquals**
 
 **Description**:  This function will validate if a specified element text is equal to the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2731,7 +2731,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextIContains**
+* **assertElementTextIContains**
 
 **Description**:  This function will validate if a specified element text contains the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2745,7 +2745,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextIStartsWith**
+* **assertElementTextIStartsWith**
 
 **Description**: This function will validate if a specified element text begins with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2759,7 +2759,7 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-**assertElementTextIEndsWith**
+* **assertElementTextIEndsWith**
 
 **Description**:  This function will validate if a specified element text ends with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -2775,7 +2775,7 @@ Now the value 50(a+b), will be stored in var.
 
 ### **<u>URL</u>**
 
-**assertUrlEquals**
+* **assertUrlEquals**
 
 **Description**:This function will validate if the current URL equals the user-provided data.
 
@@ -2789,7 +2789,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   |
 
-**assertUrlContains**
+* **assertUrlContains**
 
 **Description**:This function will validate if the current URL has the user-provided data.
 
@@ -2803,7 +2803,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-**assertUrlStartsWith**
+* **assertUrlStartsWith**
 
 **Description**:This function will validate if the current URL beings with the user-provided data.
 
@@ -2817,7 +2817,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-**assertUrlEndsWith**
+* **assertUrlEndsWith**
 
 **Description**:This function will validate if the current URL text ends with user-provided data.
 
@@ -2831,7 +2831,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-**assertUrlMatches**
+* **assertUrlMatches**
 
 **Description**: This function will validate if the current URL matches with the user-provided data. You can also use regular expression in the Input field.
 
@@ -2845,7 +2845,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-**assertUrlIEquals**
+* **assertUrlIEquals**
 
 **Description**: This function will validate if the current URL is equal to the user-provided data. This function will ignore case of user-provided data.
 
@@ -2859,7 +2859,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-**assertUrlIContains**
+* **assertUrlIContains**
 
 **Description**: This function will validate if the current URL has the user-provided data.This function will ignore case of user-provided data.
 
@@ -2873,7 +2873,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-**assertUrlIStartsWith**
+* **assertUrlIStartsWith**
 
 **Description**: This function will validate if the current URL begins with the user-provided data. This function will ignore case of user provided data.
 
@@ -2887,7 +2887,7 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-**assertUrlIEndsWith**
+* **assertUrlIEndsWith**
 
 **Description**: This function will validate if the current URL ends with the user-provided data. This function will ignore case of user-provided data.
 
@@ -2900,7 +2900,6 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 	@value  |   	   |
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
-
 
 # Webservice Actions 
 
