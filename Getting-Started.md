@@ -1,8 +1,8 @@
 ## **Contents**
 * [Shortcuts](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Shortcuts)
-* [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Webactions)
-* [Web-Service Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Webservice-actions)
-* [Mobile](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Mobile)
+* [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Webactions)
+* [Web-Service Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Webservice-actions)
+* [Mobile](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Mobile)
 
 ## Shortcuts
 
@@ -92,7 +92,7 @@
 
 
 ## Web Actions
-### <u>Basic</u>
+### **<u>Basic</u>**
 
 **Set**
 
@@ -111,7 +111,9 @@
 Inputs in the Input column can be either **hardcoded** (in this case the data is preceded by a "**@**"), passed from the data sheet (**datasheet name : column name**) or passed from a variable value (**%variable name%**), as given in the above example.
 
 **Click**
+
 **Description**: This function is used to perform click operation on an object.
+
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -119,11 +121,9 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Object     |              |           |
 
 
-### rightClick
+**rightClick**
 
 **Description**: This function is used to perform right click operation on an object or in the browser.
-
-
 
 **Example:**
 
@@ -132,12 +132,9 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 | Browser    |              |           |
 | Object	 |              |			|  
 
-### SubmitIfExists
+**SubmitIfExists**
 
 **Description**: This function will check if an object exists. If the object exists, it will submit else it will ignore that step.
-
-
-
 
 **Example:**
 
@@ -145,14 +142,9 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-
-### RestartBrowser
-
+**RestartBrowser**
 
 **Description**:  This function is used to restart browser.
-
-
 
 **Example:**
 
@@ -160,12 +152,10 @@ Inputs in the Input column can be either **hardcoded** (in this case the data is
 |------------|--------------|-----------|
 | Browser     |              |           |
 
-
-### changeWaitTime
-
+**changeWaitTime**
 
 **Description**: This function is used to change the default wait time(Default 10 sec). 
-The default wait time for all the wait actions defined after **changeWaitTime** action will be the same as defined in the **changeWaitTime** action.
+.The default wait time for all the wait actions defined after **changeWaitTime** action will be the same as defined in the **changeWaitTime** action.
 
 **Input Format** : @Time in seconds
 
@@ -177,13 +167,10 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-### setElementTimeOut
-
+**setElementTimeOut**
 
 **Description**: This function is used to change the default timeout for Cognizant Intelligent Test Scripter's Object finding logic.(Default 10 second). The same action needs to be called with the default time (10 sec) as parameter when there is a need to switch to the default time for the succeeding steps.
 
-
 **Input Format** : @Time in seconds
 
 **Example:**
@@ -194,22 +181,13 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-
-
-
-### setBrowserSize
-
+**setBrowserSize**
 
 **Description**: This function will Set the browser size
 
 **Input Format** : In pixels for example **@700x800** or **@700,800** or **@700 800**
 
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -217,39 +195,23 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-
-
-
-### clickIfExists
-
+**clickIfExists**
 
 **Description**:  This function will check if an element exists. If the element exists, it will click the element, else it will ignore that step.
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-### SetIfExists
-
+**SetIfExists**
 
 **Description**: This function will check if an element exists. If the element exists, data will be set for that element or that step will be ignored.
 
 **Input Format** : @Expected Text
 
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -257,18 +219,12 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-
-
-
-### setAndCheck
-
+**setAndCheck**
 
 **Description**: This function is used to enter data in object and check if the element's value matches with the entered value.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -277,41 +233,24 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-
-
-
-
-### setEncrypted
-
+**setEncrypted**
 
 **Description**: This function is used to enter encrypted data to the object specified
 
 **Input Format** : @Encrypted text
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     | @value       |           |
 | Object     | Sheet:Column |           |
 
-
-
 > **Note**: If the data is passed from a data sheet, the data in the datasheet should be encrypted
 
-
-
-### filler
-
+**filler**
 
 **Description**: This is an empty action (does nothing), useful in some cases like looping/debugging.
-
-
-
 
 **Example:**
 
@@ -319,20 +258,13 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 |------------|--------------|-----------|
 | Browser    |        |           |
 
-
-
-### StartBrowser
-
+**StartBrowser**
 
 **Description**: This function is used to start a specified browser.
 
 **Input Format** : @Browser's Name
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -340,14 +272,9 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-### StopBrowser
-
+**StopBrowser**
 
 **Description**: This function is used to stop the current browser
-
-
-
 
 **Example:**
 
@@ -355,10 +282,7 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-### AddVar
-
+**AddVar**
 
 **Description**: This function is used to add a user-defined variable with a desired value and the scope of this variable is till the end of the test case in which it is defined
 
@@ -366,11 +290,7 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 
 **Condition** : %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -378,23 +298,15 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |   %Variable%        |
 | Browser     | %dynamicVar% |  %Variable%         |
 
-
-
-### AddGlobalVar
-
+**AddGlobalVar**
 
 **Description**: Same as **AddVar** but scope is till the end of the test set execution. 
 
-
 **Input Format** : Text in Input 
-
 
 **Condition** : %variable name%
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -402,56 +314,33 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column | %Variable%  |
 | Browser     | %dynamicVar% | %Variable%  |
 
-
-
-### clear
-
+**clear**
 
 **Description**: This function is used to clear the object's text
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |   |
 
-
-
-
-### moveTo
-
+**moveTo**
 
 **Description**: Move the browser view to the specified element.
 
-
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |   |
 
-
-
-### Open
-
+**Open**
 
 **Description**: This function will open the URL provided by the user in the default browser
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -459,21 +348,13 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-
-
-### highlight
-
+**highlight**
 
 **Description**:  Make a rectangular border around the element
 
 **Input Format** : Color in hexcode like **@#ff44ff**. If it is left empty red will be taken as default.
 
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -482,208 +363,121 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |          |
 | Object     | %dynamicVar% |           |
 
+### **<u>Verify Element</u>**
 
-
-
-## Verify Element 
-
-### verifyElementNotPresent
-
+**verifyElementNotPresent**
 
 **Description**: This function will check if the specified element is not present in the web page ie. In the DOM .
 
-
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-### verifyElementNotSelected
-
+**verifyElementNotSelected**
 
 **Description**: This function will check if the specified element is not selected.
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-
-
-### verifyElementNotDisplayed
-
+**verifyElementNotDisplayed**
 
 **Description**: This function will verify if the element is not displayed.
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-
-### verifyElementNotEnabled
-
+**verifyElementNotEnabled**
 
 **Description**:  This function will check if the specified element is not enabled
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-### verifyElementDisplayed
-
+**verifyElementDisplayed**
 
 **Description**: This function will check if the object is displayed on web page.
 
-
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-### verifyHSrollBarPresent
-
+**verifyHSrollBarPresent**
 
 **Description**: This function will check if the horizontal scrollbar is present.
 
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-### verifyHSrollBarNotPresent
-
+**verifyHSrollBarNotPresent**
 
 **Description**: This function will check if the horizontal scrollbar is not present.
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-
-### verifyVSrollBarPresent
-
+**verifyVSrollBarPresent**
 
 **Description**:  This function will check if the vertical scrollbar is present.
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-
-
-### verifyVSrollBarNotPresent
-
+**verifyVSrollBarNotPresent**
 
 **Description**: This function will check if the vertical scrollbar is not present.
 
-
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-### verifyElementPresent
-
+**verifyElementPresent**
 
 **Description**: This function will check if the specified element is present in the web page ie) in the DOM.
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-
-### verifyElementSelected
-
+**verifyElementSelected**
 
 **Description**: This function will check if the element is selected.
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-
-
-
-### verifyElementEnabled
-
+**verifyElementEnabled**
 
 **Description**: This function will check if the element is enabled.
-
-
-
 
 **Example:**
 
@@ -691,20 +485,13 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 |------------|--------------|-----------|
 | Object    |        |           |
 
-
-
-
-### verifyPageSource
+**verifyPageSource**
 
 **Description**: This function will check if the page source content of the current page is matching with the expected page source content provided by the user.
 
 **Input Format** : @Expected PageSource Content
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -712,26 +499,19 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
+### **<u>Browser Utility</u>**
 
-
-## Browser Utility
-
-### maximize
+**maximize**
 
 **Description**:This function is used for maximizing the browser window.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-### authenticate
+**authenticate**
 
 **Description**:This function is used for handing the authentication window. Supports IE only. If executed for other browsers the script will fail. You can skip this by setting **optional** value in the Condition field.
 
@@ -741,25 +521,18 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 
 **Example:**
 
-
-
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |   @data     |           |
 | Browser     |   @data     |optional   |
 
+### **<u>By Label</u>**
 
-## By Label
-
-### setInputByLabel
+**setInputByLabel**
 
 **Description**: This function will set an input element, with the given data,  that is adjacent to the provided label element.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -767,36 +540,23 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-
-### clickInputByLabel
+**clickInputByLabel**
 
 **Description**: This function will click an input element that is adjacent to the provided label element.
 
-
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-### clickInputByText
-
+**clickInputByText**
 
 **Description**: This function will click an input element that is adjacent to the provided text 
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -804,41 +564,23 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-
-### submitInputByLabel
-
+**submitInputByLabel**
 
 **Description**: This function will submit input element adjacent to the provided label element.
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |       |           |
 
-
-
-
-
-
-### assertElementTextContainsByLabel
+**assertElementTextContainsByLabel**
 
 **Description**: This function will check if the text of the input element adjacent to provided label element contains the given text(in the Input Column) 
 
-
 **Input Format** : @Expected Text.
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -846,17 +588,11 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-
-
-###  assertElementTextByLabel
+**assertElementTextByLabel**
 
 **Description**:  This function will check if the text of the input element adjacent to provided label element equals the given text(in the Input Column)
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -864,13 +600,9 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
+### **<u>Verifications</u>**
 
-
-
-
-## Verifications
-
-### verifyVariableFromDataSheet
+**verifyVariableFromDataSheet**
 
 **Description**: This function will validate the value of a given variable against data in a datasheet cell.
 
@@ -880,26 +612,17 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 
 **Example:**
 
-
-
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     | sheet:column       | 	%variable%          |
 
-
-
-### verifyCookiePresent
+**verifyCookiePresent**
 
 **Description**: This function will check if the cookie is present. Search will occur based on the cookie name.
 
 **Input Format**:@Cookie name.
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -907,20 +630,13 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-### verifyCookieByName
-
+**verifyCookieByName**
 
 **Description**: This function will search for the cookie by name and then compare the cookie value with the user-provided value.
 
 **Input Format** : @Cookie name:Cookie value.
 
-
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -928,22 +644,13 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-
-
-
-
-### verifyAlertText
-
+**verifyAlertText**
 
 **Description**: This function will match the alert text with the expected value.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -951,61 +658,35 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-
-
-### verifyAlertPresent
+**verifyAlertPresent**
 
 **Description**:This function will verify the presence of an alert.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-###  verifyVariable
-
-
+**verifyVariable**
 
 **Description**:  This function will check if the stored variable value matches the expected value.
 
- **Input Format** : @VariableName=Value
-
-
+**Input Format** : @VariableName=Value
 
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     | @value        |           |
 
-
-
-
-### verifyTextPresentInPage
+**verifyTextPresentInPage**
 
 **Description**: This function will search for the text inside html tag of the page.
 
-
 **Input Format**:@Expected Text
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1013,101 +694,65 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
+### **<u>Wait for</u>**
 
-
-
-
-
-
-## Wait for
-
-### waitForElementToBeVisible
+**waitForElementToBeVisible**
 
 **Description**:  This function will wait till the element is visible on the screen
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |     Time in seconds      |
 
-
-### waitForElementToBeInVisible
+**waitForElementToBeInVisible**
 
 **Description**: This function will wait till the element becomes invisible.
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |        Time in seconds     |
 
-
-
-### waitForElementToBeClickable
-
+**waitForElementToBeClickable**
 
 **Description**: This function will wait till the element becomes clickable.
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |        Time in seconds     |
 
-
-
-### waitForElementToBeSelected
+**waitForElementToBeSelected**
 
 **Description**: This function will wait till the element is selected
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |        Time in seconds     |
 
-
-
-
-
-
-### waitForElementToContainText
+**waitForElementToContainText**
 
 **Description**: This function will wait till the element contains the given text
-
 
 **Input Format** : @Text to check.
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "**ChangeWaitTime**" function with the desired wait time
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1115,21 +760,15 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |  Time in seconds          |
 | Object     | %dynamicVar% |   Time in seconds         |
 
-
-### waitForElementToContainValue
+**waitForElementToContainValue**
 
 **Description**:  This function will wait till the element contains the given value
-
 
 **Input Format** : @Text to check.
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1137,27 +776,19 @@ The default wait time for all the wait actions defined after **changeWaitTime** 
 | Object     | Sheet:Column |  Time in seconds          |
 | Object     | %dynamicVar% |   Time in seconds         |
 
-
-
-### waitForElementToBePresent
+**waitForElementToBePresent**
 
 **Description**: This function will wait till the element loads in the DOM.
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
-| Browser     |        | 	Time in seconds          |
+| Browser    |              | 	Time in seconds          |
 
-
-
-### waitForFrameAndSwitch
+**waitForFrameAndSwitch**
 
 **Description**:  This function will wait for the frame to be available and switch to it.
 
@@ -1169,60 +800,38 @@ If the object name used is "Browser", then you need to give the frame **id or na
 
 **Condition** : Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "**ChangeWaitTime**" function with the desired wait time
 
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |   frame id or name or index     |   Time in seconds  (optional)|
 |Frame itself as an element| |Time in seconds  (optional)|
 
-
-
-### waitForPageLoaded
+**waitForPageLoaded**
 
 **Description**: This function will wait till the page is loaded. **Note: This is not for Ajax calls**
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |   Time in seconds        |
 
-
-
-
-### waitForAlertPresent
+**waitForAlertPresent**
 
 **Description**:  This function will wait for alert to appear on the page.
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |   Time in seconds        |
 
-
-
-
-### waitForTitleToBe
-
+**waitForTitleToBe**
 
 **Description**:  This function will wait till the title of the page matches with the given text.
 
@@ -1230,11 +839,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1243,14 +848,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 | Browser     | %dynamicVar% |     Time in seconds       |
 
 
-
-
-
-
-
-
-### waitForTitleToContain
-
+**waitForTitleToContain**
 
 **Description**:  This function will wait till the title of the page has the given text.
 
@@ -1258,12 +856,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1271,12 +864,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 | Browser     | Sheet:Column |  Time in seconds          |
 | Browser     | %dynamicVar% |     Time in seconds       |
 
-
-
-
-
-### waitTillCustomScript
-
+**waitTillCustomScript**
 
 **Description**:   This function will wait till the given javascript condition returns true. It is applicable only for JavaScript functions that return a boolean value.
 
@@ -1284,12 +872,7 @@ If the object name used is "Browser", then you need to give the frame **id or na
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1297,84 +880,51 @@ If the object name used is "Browser", then you need to give the frame **id or na
 | Browser     | Sheet:Column |  Time in seconds          |
 | Browser     | %dynamicVar% |     Time in seconds       |
 
-
-
-
-### clickAndWait
-
+**clickAndWait**
 
 **Description**: This function is used for clicking and waiting for the page to be loaded.
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-### waitForElementSelectionToBeTrue
+**waitForElementSelectionToBeTrue**
 
 **Description**:  This function will wait till the element selection becomes true
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use "ChangeWaitTime" function with the desired wait time
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        | Time in seconds          |
 
-
-
-### waitForElementSelectionToBeFalse
-
+**waitForElementSelectionToBeFalse**
 
 **Description**: This function will wait till the element selection becomes false.
 
 **Condition** :Time in seconds [Optional]. If left empty default waitTime[10 sec] will be considered. If you want to increase the default wait time then you can use **ChangeWaitTime** function with the desired wait time
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        | Time in seconds          |
 
-
-
-
-## Switch to 
+### **<u>Switch to</u>**
 
 To switch to a new frame, you can either go for these actions or you can set the frame id or name under the frame property of your object in the UI of the tool.
 
-
-### switchToFrameByIndex
-
+**switchToFrameByIndex**
 
 **Description**:  This function is used for switching control to a frame by given index.
 
 **Input Format** :  @Frame's Index
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1382,19 +932,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |          |
 
-
-### switchToWindowByTitle
-
+**switchToWindowByTitle**
 
 **Description**:   This function is used for switching control to a window by  given title.
 
 **Input Format** : @Window's Title
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1402,22 +946,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |          |
 
-
-
-
-### switchToWindowByIndex
-
+**switchToWindowByIndex**
 
 **Description**:  This function is used for switching control to a window by  given index.
 
 **Input Format** : @Window's Index
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1425,21 +960,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-
-
-### switchToFrame
-
+**switchToFrame**
 
 **Description**:  This function is used for switching control to  frame with id or name specified.
 
 **Input Format** : @Frame Name or Id
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1447,21 +974,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-
-
-### switchToWindowByTitleStartsWith
-
+**switchToWindowByTitleStartsWith**
 
 **Description**: This function is used for switching control to another window whose title begins with the provided data.
 
 **Input Format** : @Expected text
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1469,23 +988,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-
-
-### switchToWindowByTitleContains
-
+**switchToWindowByTitleContains**
 
 **Description**: This function is used for switching control to another window whose title has the provided data.
 
 **Input Format** : @Expected text
 
-
-
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1493,24 +1002,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-
-
-
-
-
-### switchToWindowByTitleEndsWith
-
+**switchToWindowByTitleEndsWith**
 
 **Description**: This function is used for switching control to another window whose title ends with the provided data
 
 **Input Format** : @Expected text
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1518,24 +1016,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-
-
-
-
-
-### switchToWindowByTitleMatches
-
+**switchToWindowByTitleMatches**
 
 **Description**: This function is used for switching control to another window whose title matches with the provided data (can use regex also). 
 
 **Input Format** : @Expected text
 
-
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1543,37 +1030,23 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |            |
 | Browser     | %dynamicVar% |           |
 
-
-### switchToDefaultContent
-
+**switchToDefaultContent**
 
 **Description**:  This function is used for switching control to the default window.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-### createAndSwitchToWindow
-
+**createAndSwitchToWindow**
 
 **Description**:  This function is used to create a new window and then for switching control to the newly created window.
 
 **Input Format** :  @url to open after creating a new window. If this input column is empty then empty url will be loaded
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -1582,36 +1055,23 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |        |
 | Browser     | %dynamicVar% |         |
 
-
-
-### closeAndSwitchToWindow
-
+**closeAndSwitchToWindow**
 
 **Description**:  This function will close the current window and switch back to the default window.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser   |       |            |
 
+### **<u>Drop down</u>**
 
-
-
-
-## Drop down
-
-### selectByIndex
+**selectByIndex**
 
 **Description**:  This function will select an option from a drop down whose index matches the given index.
 
 **Input Format** :  @Expected Value's Index
-
-
 
 **Example:**
 
@@ -1621,12 +1081,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### deSelectAll
+**deSelectAll**
 
 **Description**:  This function will clear all the selected entries. This is only valid when there is support for multiple selections in the drop down.
-
-
 
 **Example:**
 
@@ -1634,15 +1091,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |       |          |
 
-
-
-### selectByVisibleText
+**selectByVisibleText**
 
 **Description**:  This function will select an option from a drop down whose visible text matches the given text.
 
 **Input Format** :  @Expected Value's Index
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1651,15 +1105,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-
-### selectMultipleByText
+**selectMultipleByText**
 
 **Description**:  This function will select all options that display the text matching the given text.
 
 **Input Format** :  @Expected Text1,Expected Text2
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1668,16 +1119,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-
-### selectMultipleByValue
+**selectMultipleByValue**
 
 **Description**:  This function will select all options that have value matching the given value.
 
 **Input Format** :  @Expected value1,Expected value2
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1686,14 +1133,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### selectByValue
+**selectByValue**
 
 **Description**:  This function will select an option from a drop down whose value ('value' attribute of option HTML tag) matches the given value.
 
 **Input Format** :  @Expected Text
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1702,14 +1147,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### selectMultipleByIndex
+**selectMultipleByIndex**
 
 **Description**:  This function will select all multiple options that have index matching the given set of indices.
 
 **Input Format** : @Expected index1,Expected index2
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1718,14 +1161,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### deSelectByVisibleText
+**deSelectByVisibleText**
 
 **Description**:  This function will de-select an option that displays text matching the given text.
 
 **Input Format** :  @Expected Text
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1734,15 +1175,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### deSelectByValue
+**deSelectByValue**
 
 **Description**:  This function will de-select an option that has value matching the given value.
 
 **Input Format** : @Expected value
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1751,14 +1189,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### deSelectByIndex
+**deSelectByIndex**
 
 **Description**:  This function will de-select an option that has index matching the given index.
 
 **Input Format** :  @Expected index
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1767,14 +1203,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### assertSelectContains
+**assertSelectContains**
 
 **Description**: This function will assert if the selected element from the drop down matches the user-specified input.
 
 **Input Format** :  @Expected Text
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1783,14 +1217,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### selectValueFromUnorderedList
+**selectValueFromUnorderedList**
 
 **Description**:  This function will select the value based on the visible text from an unordered list.
 
 **Input Format** :  @Expected Text
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1799,14 +1231,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### selectIndexFromUnorderedList
+**selectIndexFromUnorderedList**
 
 **Description**:  This function will select the value from an unordered list based on the index.
 
 **Input Format** :  @Expected Value's index
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1815,14 +1245,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### deSelectMultipleByText
+**deSelectMultipleByText**
 
 **Description**:  This function will deselect all options that display text matching the given text.
 
 **Input Format** :  @Expected Text1,Expected Text2
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1831,14 +1259,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### deSelectMultipleByValue
+**deSelectMultipleByValue**
 
 **Description**:  This function will de-select all options that has value matching the given values.
 
 **Input Format** :  @Expected value1,Expected value2
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1847,14 +1273,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### deSelectMultipleByIndex
+**deSelectMultipleByIndex**
 
 **Description**:  This function will de-select all options that has index matching the given indices. This is done by examining the "index" attribute of an element, and not merely by counting.If there is no index attribute used then option identified by the count
 
 **Input Format** :  @Expected index1,Expected index2
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1863,14 +1287,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### selectAll
+**selectAll**
 
 **Description**:   This function will select all options from a select element.
-
-
-
-
 
 **Example:**
 
@@ -1879,18 +1298,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     |        |          |
 |
 
+### **<u>Table</u>**
 
-
-## Table
-
-
-### getCellValue
+**getCellValue**
 
 **Description**:   This function is used to get data from the desired cell of the web table and store it in a user-defined variable.
 
-
 **Input Format** : @RowNo;ColNo,%variableName%
-
 
 **Example:**
 
@@ -1898,12 +1312,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-
-
-### getColCount
+**getColCount**
 
 **Description**:   This function is used to count the number of columns in a desired row in a web table and store it in a user-defined variable.
-
 
 **Input Format** : @RowNo,%variableName%
 
@@ -1913,15 +1324,11 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-
-### getRowNumber
+**getRowNumber**
 
 **Description**:   This function is used to get the number of the row of the desired data in a web table and store it in a user-defined variable.
 
-
 **Input Format** : @Expected Data,%variableName%
-
-
 
 **Example:**
 
@@ -1929,16 +1336,11 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-
-
-### getColNumber
+**getColNumber**
 
 **Description**:  This function is used to get the column number of the desired data in a web table and store it in a user-defined variable.
 
-
 **Input Format** : @Expected Data,%variableName%
-
-
 
 **Example:**
 
@@ -1946,14 +1348,11 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     | @value       |          |
 
-
-### getRowCount
+**getRowCount**
 
 **Description**:   This function is used to count the number of rows in a web table and store it in a user-defined variable.
 
-
 **Input Format** : %variableName%
-
 
 **Example:**
 
@@ -1963,18 +1362,12 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
+### **<u>Relative Command</u>**
 
-## Relative Command
-
-
-### set_Relative
-
+**set_Relative**
 
 **Description**:   This function will set data in an element based on the property of its parent (Useful when a page has objects with similar properties but their parents are unique).
 
-
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -1983,14 +1376,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-
-### click_Relative
-
+**click_Relative**
 
 **Description**:   This function will click an element based on the property of its parent (Useful when a page has objects with similar properties but their parents are unique)
-
-
 
 **Example:**
 
@@ -1998,17 +1386,15 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
+### **<u>Dynamic Object</u>**
 
-## Dynamic Object
-
-### setglobalObjectProperty
+**setglobalObjectProperty**
 
 **Description**:   This function is used to customize all objects’ property based on the requirement at runtime.User can give his desired value as an input which will replace the matching condition in the object's property. **For more details, please refer to Help>Faq>Dynamic Object Handling>How to change Object property at runtime? **
 
 **Input Format** :Input Column : @User Defined Text String
 
- **Condition Column** : #Variable name
-
+**Condition Column** : #Variable name
 
 **Example:**
 
@@ -2018,17 +1404,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |      %var%       |
 | Browser     | %dynamicVar% |      %var%      |
 
-
-### setObjectProperty
+**setObjectProperty**
 
 **Description**:  This function is used to customize any object property based on the requirement during the runtime. User can give a desired value as an input which will replace the matching condition in the object property. **For more details, refer to: Help>Faq>Dynamic Object Handling>How to change Object property at runtime?**
 
 **Input Format** : @User Defined Text String
 
 **Condition Column** : #Variable name
-
-
-
 
 **Example:**
 
@@ -2038,15 +1420,11 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |    %var%         |
 | Object     | %dynamicVar% |   %var%         |
 
+### **<u>Checkbox</u>**
 
-
-## Checkbox
-
-### uncheck
+**uncheck**
 
 **Description**:  This function will uncheck the specified check box.
-
-
 
 **Example:**
 
@@ -2054,11 +1432,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
-### checkAllCheckBoxes
+**checkAllCheckBoxes**
 
 **Description**:  This function will check all the checkboxes on a page.
-
-
 
 **Example:**
 
@@ -2066,36 +1442,29 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Browser     |        |          |
 
-### check
+**check**
 
 **Description**:  This function will check the specified checkbox element.
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |          |
 
+### **<u>JS Commands</u>**
 
-## JS Commands
-
-### clickByJS
-
+**clickByJS**
 
 **Description**:  This function will use JavaScript to click an object (useful when selenium functions do not work).
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |          |
 
-
-### setByJS
+**setByJS**
 
 **Description**:  This function will use JavaScript to set data in an object (useful when selenium functions do not work).
 
@@ -2109,14 +1478,11 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-### setEncryptedByJS
+**setEncryptedByJS**
 
 **Description**:  This function will use JavaScript to set encrypted data in an object (useful when selenium functions do not work).
 
 **Input Format** : @Expected encrypted data
-
-
 
 **Example:**
 
@@ -2126,14 +1492,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |            |
 | Object     | %dynamicVar% |           |
 
-
-
-
-### clearByJS
-
+**clearByJS**
 
 **Description**:  This function will use JavaScript to clear an objects text content  (useful when selenium functions do not work).
-
 
 **Example:**
 
@@ -2141,12 +1502,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
-
-### selectByJS
-
+**selectByJS**
 
 **Description**: This function is used to select a given option from a drop down and is useful when selenium functions do not work.  
-
 
 **Example:**
 
@@ -2156,12 +1514,9 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-
-### assertInsideBounds
+**assertInsideBounds**
 
 **Description**: To function is used to check if the given object is inside the boundary.
-
-
 
 **Example:**
 
@@ -2169,8 +1524,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object     |        |          |
 
-
-### executeEval
+**executeEval**
 
 **Description**: This function is used to execute the JavaScript commands 
 
@@ -2184,196 +1538,121 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
+### **<u>AssertElement</u>**
 
-## AssertElement 
-
-
-### assertElementNotPresent
-
+**assertElementNotPresent**
 
 **Description**: This function will check if the specified element is not present in the web page ie. In the DOM itself.
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-### assertElementNotSelected
-
+**assertElementNotSelected**
 
 **Description**:  This function will check if the specified element is not selected
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-
-
-### assertElementNotDisplayed
-
+**assertElementNotDisplayed**
 
 **Description**: This function will check if the specified element is not displayed.
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-
-### assertElementNotEnabled
-
+**assertElementNotEnabled**
 
 **Description**:  This function will check if the specified element is not enabled.
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-### assertElementDisplayed
-
+**assertElementDisplayed**
 
 **Description**:  This function will check if the object is displayed on web page.
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-
-
-
-### assertHScrollBarPresent
-
+**assertHScrollBarPresent**
 
 **Description**: This function will check if horizontal scrollbar is present.
 
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-
-
-
-### assertHScrollBarNotPresent
-
+**assertHScrollBarNotPresent**
 
 **Description**: This function will check if horizontal scrollbar is not present.
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-### assertVScrollBarPresent
-
+**assertVScrollBarPresent**
 
 **Description**:   This function will check if vertical scrollbar is present.
 
-
 **Example:**
-
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-### assertVScrollBarNotPresent
-
+**assertVScrollBarNotPresent**
 
 **Description**: This function will check if vertical scrollbar is not present.
 
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-### assertElementPresent
-
+**assertElementPresent**
 
 **Description**:  This function will check if specified element is present in the web page ie. In the DOM of the page
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-
-### assertElementSelected
-
+**assertElementSelected**
 
 **Description**: This function will check if the element is selected.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-
-
-
-### assertElementEnabled
-
+**assertElementEnabled**
 
 **Description**: This function will check if the element is enabled.
-
-
 
 **Example:**
 
@@ -2381,10 +1660,7 @@ To switch to a new frame, you can either go for these actions or you can set the
 |------------|--------------|-----------|
 | Object    |        |           |
 
-
-
-
-### assertPageSource
+**assertPageSource**
 
 **Description**: This function will check if the page source content of the current page is matching with the expected page source content provided by the user.
 
@@ -2392,115 +1668,71 @@ To switch to a new frame, you can either go for these actions or you can set the
 
 **Example:**
 
-
-
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     | @value       |           |
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
+### **<u>Common methods</u>**
 
-
-
-## Common methods
-
-
-
-### refreshDriver
+**refreshDriver**
 
 **Description**: This function will refresh the current web page.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-### forward
+**forward**
 
 **Description**:  This function is used for navigating forward to next page.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-### submit
+**submit**
 
 **Description**:  This function will Submit an element.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-### dragElement
+**dragElement**
 
 **Description**: This function will drag the specified element(under Object column) which can be later dropped on to other element by using **dropElement**.
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-### dropElement
+**dropElement**
 
 **Description**: This function will drop the element which is dragged by using **dragElement** over the object specified here.
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-### dragAndDropBy
+**dragAndDropBy**
 
 **Description**: This function will drag and drop an object by specified coordinates in the input column. 
 
 **Input Format** :@x-coordinate,y-coordinate
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2508,19 +1740,13 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           |
 
-
-
-### addCookie
+**addCookie**
 
 **Description**:  This function will add a cookie defined in the input column.
 
 **Input Format** : @Cookie Name:Cookie Value
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2528,36 +1754,23 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-### back
+**back**
 
 **Description**: This function is used for navigating to the previous page.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-
-
-### pause
+**pause**
 
 **Description**:This function is used for giving a pause (Thread.sleep) in execution.
 
 **Input Format** :  @Time in miliseconds
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2565,171 +1778,112 @@ To switch to a new frame, you can either go for these actions or you can set the
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-### doubleClickElement
+**doubleClickElement**
 
 **Description**: This function will double-click on an object.
 
-
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-
-
-### mouseOverElement
+**mouseOverElement**
 
 **Description**: This function will perform the mouse over action on the object.
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-### dragToAndDropElement
+**dragToAndDropElement**
 
 **Description**: This function is used to perform drag and drop operation. Specify the object which you want to drag, in the 'Object' column and specify the object on which you want to drop ,in the 'input' column.
 
 **Input Format** : @PageName:ObjectName(Destination)
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     | @value       |           |
 
-
-
-
-### releaseElement
+**releaseElement**
 
 **Description**:  This function is used to release the element held by **clickAndHoldElement**
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |           |
 
-
-### saveScreenshot
+**saveScreenshot**
 
 **Description**: This function will capture the screenshot and save in the specific location.
 
 **Input Format** : @File destination (eg. @D:\filename.png)
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     | @value       |           |
 
-### takeScreenshot
+**takeScreenshot**
 
 **Description**:  This function will take a screenshot
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |        |           |
 
-
-### saveElementScreenshot
+**saveElementScreenshot**
 
 **Description**: This function will take a screenshot of the web element and save it in the location specified under the Input column. If no location is specified then the default location is **your project folder\ObjectRepository\Pagename\objectname**.
 
 This function can also be used to save screenshots for the entire set of page objects, under the default location which is inside the **ObjectRepository** folder.
 
-
 **Input Format (Optional)** : @File destination (eg. @D:\foldername) 
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |  @File destination(optional)     |           |
 | Browser     |  @PageName from the object repository     |           |
 
-
-
-
-
-### storeCurrentUrl
+**storeCurrentUrl**
 
 **Description**:  This function will store the current URL into a user defined variable.
 
 **Input Format** : %variable name%
 
-
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     | %dynamicVar% |           |
 
-
-### storeTextinDataSheet
+**storeTextinDataSheet**
 
 **Description**: This Function will store the element's text into respective column of a given datasheet.
 
 **Input Format** : @Expected datasheet name:column name
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |  Sheet:Column |           |
 
-
-
 **Note**: Ensure that your data sheet doesn't contain column names with spaces.
 
-
-### storeTextPresent
+**storeTextPresent**
 
 **Description**: This function will check if the element has expected text and store the flag 'True' or 'False' in the variable.
 
@@ -2737,11 +1891,7 @@ This function can also be used to save screenshots for the entire set of page ob
 
 **Condition** : %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2749,45 +1899,31 @@ This function can also be used to save screenshots for the entire set of page ob
 | Object     |  Sheet:Column |       %var%     |
 | Object     |  %dynamicVar%  |      %var%      |
 
-
-### storePageSource
+**storePageSource**
 
 **Description**: This function will store the page source content into a user-defined variable.
 
 **Input Format** : %variable name%
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |    %variable name%     |           |
 
-
-
-### storeElementSelected
+**storeElementSelected**
 
 **Description**:  This function will check if the element is selected and store the flag 'True' or 'False' in the variable.
 
 **Input Format** : %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |    %variable name%     |           |
 
-
-
-### storeElementAttribute
+**storeElementAttribute**
 
 **Description**:  This function will store the element's attribute value into a user-defined variable.
 
@@ -2795,11 +1931,7 @@ This function can also be used to save screenshots for the entire set of page ob
 
 **Condition** : %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2807,25 +1939,19 @@ This function can also be used to save screenshots for the entire set of page ob
 | Object     |  Sheet:Column |       %var%    |
 | Object     |  %dynamicVar%  |    %var%       |
 
-
-
-### storeElementValue
+**storeElementValue**
 
 **Description**:   This function will store the element's ‘value‘ attribute into a user-defined variable.
 
 **Input Format** : %variable name%
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |    %variable name%     |           |
 
-
-### storeCookiePresent
+**storeCookiePresent**
 
 **Description**:   This function will check if the given cookie is present and store the flag 'True' or 'False' in the variable.
 
@@ -2833,11 +1959,7 @@ This function can also be used to save screenshots for the entire set of page ob
 
 **Condition**: %variable%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2845,8 +1967,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-### storeCookieByName
+**storeCookieByName**
 
 **Description**:   This function will store the given cookie's value in the variable.
 
@@ -2854,32 +1975,19 @@ This function can also be used to save screenshots for the entire set of page ob
 
 **Condition**: %variable%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |    @value     |    %variable%       |
 
-
-
-
-
-### storeAlertText
+**storeAlertText**
 
 **Description**:   This function will store alert text into a user defined variable.
 
-
 **Input Format**: %variable%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2887,39 +1995,25 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-
-### storeAlertPresent
+**storeAlertPresent**
 
 **Description**:   This function will check if alert is present and store the flag 'True' or 'False' in a given variable.
 
 **Input Format**: %variable%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |   %variable%      |           |
 
-
-
-
-### sendKeysToElement
+**sendKeysToElement**
 
 **Description**:  This function is used to perform keyboard events with respect to object.
 
 **Input Format** :  @Keyboard_Keys(like Enter,Shift,Ctrl,Ctrl+A) 
 
-
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2927,18 +2021,13 @@ This function can also be used to save screenshots for the entire set of page ob
 | Object     |  Sheet:Column |           |
 | Object     |  %dynamicVar%  |           |
 
-
-### sendKeysToWindow
+**sendKeysToWindow**
 
 **Description**:  This function is used to perform the keyboard actions with respect to window.
 
 **Input Format** : @Keyboard_Keys(like Enter,Shift,Ctrl,Ctrl+T) 
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2946,17 +2035,13 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-### deleteCookie
+**deleteCookie**
 
 **Description**:  This function will delete the cookie specified by the user.
 
 **Input Format** : @Cookie Name
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2964,18 +2049,13 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-### answerAlert
+**answerAlert**
 
 **Description**:  This function is used for switch control to alert and answer it.
 
-
 **Input Format** : @Expected Text
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -2983,47 +2063,35 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-### acceptAlert
+**acceptAlert**
 
 **Description**:  This function is used for switch control to alert and accept it.
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-
-### dismissAlert
+**dismissAlert**
 
 **Description**:  This function is used to switch control to alert and  to dismiss it.
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-### storeVariable
+**storeVariable**
 
 **Description**:  This function will store the given data (in the input column) into a user-defined variable.This function is same as **AddVar** action.
-
 
 **Input Format** : @Desired Value
 
 **Condition**: %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3031,8 +2099,7 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-### storeVariableInDataSheet
+**storeVariableInDataSheet**
 
 **Description**:  This function will store the variable's value (as given in the condition column) in the given data sheet and data column
 
@@ -3040,30 +2107,19 @@ This function can also be used to save screenshots for the entire set of page ob
 
 **Condition**: %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |  Sheet:Column |   %var%        |
 
-
-
-
-
-### storeTitle
+**storeTitle**
 
 **Description**:   This function will store the current web page title into a user-defined variable.
 
 **Input Format** : %variable name%
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3071,25 +2127,19 @@ This function can also be used to save screenshots for the entire set of page ob
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-
-### storeText
+**storeText**
 
 **Description**:  This function will store the element's text into a user-defined variable.
 
 **Input Format** : %variable name%
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |  %dynamicVar%  |           |
 
-
-### storeEval
+**storeEval**
 
 **Description**:  Function to store a Javascript expression's value in a variable.
 
@@ -3103,25 +2153,19 @@ Now the value 50(a+b), will be stored in var.
 
 **Input Format** :  javascript 
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |    @value     |    %var%       |
 
-### print
+**print**
 
 **Description**:  This function can be used for printing expected data in report.
 
 **Input Format** : @Expected Text or variable can also be printed like %var_name%
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3129,36 +2173,25 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-### close
+**close**
 
 **Description**:  This function will close the selenium Web Driver.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
+### **<u>Scroll</u>**
 
-
-
-## Scroll
-
-### scrollHorizontallyTo
+**scrollHorizontallyTo**
 
 **Description**:  This function will scroll horizontally to a user defined position.
 
 **Input Format** : @left|right|number
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3166,19 +2199,13 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-### scrollVerticallyTo
+**scrollVerticallyTo**
 
 **Description**:  This function will scroll vertically to a user defined position.
 
-
 **Input Format** : @left|right|number
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3186,35 +2213,23 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-
-### scrollToBottom
+**scrollToBottom**
 
 **Description**:  This function will scroll to the bottom of the page
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-
-
-### scrollTo
+**scrollTo**
 
 **Description**:  This function will scroll to a user specified position. 
 
 **Input Format** :  @x co-ordinate,y co-ordinate
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3222,65 +2237,45 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-### scrollToTop
+**scrollToTop**
 
 **Description**:  This function will scroll to the top of the page
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-
-### scrollToLeft
+**scrollToLeft**
 
 **Description**:  This function will scroll to the left of the page
 
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-
-### scrollToRight
+**scrollToRight**
 
 **Description**: This function will scroll to the right of the page
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
+### **<u>Assertions</u>**
 
-
-## Assertions
-
-### assertTextPresentInPage
-
+**assertTextPresentInPage**
 
 **Description**:  This function will search for the expected text within the html tag of the page and assert the same
 
 **Input Format** :   @Expected Text
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3288,20 +2283,13 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-
-### assertVariable
-
+**assertVariable**
 
 **Description**:  This function will assert a stored variable's value with the value given by the user.
 
 **Input Format** : @%var_name%=Expected Value
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3309,18 +2297,13 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-### assertCookiePresent
-
+**assertCookiePresent**
 
 **Description**: This function will assert the presence of a cookie by it's specified name and store the result in a variable.
 
 **Input Format** :   @CookieName
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3328,36 +2311,25 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |    %variable%       |
 | Browser     |  %dynamicVar%  |   %variable%        |
 
-### assertCookieByName
-
+**assertCookieByName**
 
 **Description**:  This function will assert the cookie's (the name of the cookie is given is specified in the input column) value with the one in the input column
 
 **Input Format** :   @CookieName:CookieValue
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |    @data     |          |
 
-
-### assertAlertText
+**assertAlertText**
 
 **Description**:  This function will assert the text present in alert with the given text.
 
-
 **Input Format** :  @Expected Text
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3365,34 +2337,23 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |           |
 | Browser     |  %dynamicVar%  |           |
 
-
-
-### assertAlertPresent
+**assertAlertPresent**
 
 **Description**:  This function will assert the presence of an alert
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |         |           |
 
-
-### assertEval
+**assertEval**
 
 **Description**:   This function will assert if the evaluated javascript expression equals the expected value provided.
 
 **Input Format** :   @javascript:expectedvalue.
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3400,9 +2361,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     |  Sheet:Column |       |
 | Browser     |  %dynamicVar%  |          |
 
-
-
-### assertVariableFromDataSheet
+**assertVariableFromDataSheet**
 
 **Description**:   This function will check if the variable given in the condition column has a value equals to the value from the datasheet mentioned in the input column. 
 
@@ -3412,19 +2371,13 @@ Now the value 50(a+b), will be stored in var.
 
 **Example:**
 
-
-
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser     |  Sheet:Column |    %variable%     |
 
+### **<u>Title</u>**
 
-
-
-## Title
-
-
-### assertTitleIStartsWith
+**assertTitleIStartsWith**
 
 **Description**: This function will validate if the current page title begins with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -3438,10 +2391,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-
-
-### assertTitleEquals
-
+**assertTitleEquals**
 
 **Description**:  This function will validate if the title of the current page is equals the user-provided data.
 
@@ -3455,8 +2405,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           |
 
-### assertTitleContains
-
+**assertTitleContains**
 
 **Description**:  This function will validate if the title of the current page has the user-provided data.
 
@@ -3470,8 +2419,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-### assertTitleStartsWith
-
+**assertTitleStartsWith**
 
 **Description**:   This function will validate if the title of the current page begins with the user-provided data.
 
@@ -3485,9 +2433,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-
-### assertTitleEndsWith
-
+**assertTitleEndsWith**
 
 **Description**:   This function will validate if the title of the current page ends with the user-provided data.
 
@@ -3501,13 +2447,9 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-
-
-### assertTitleMatches
-
+**assertTitleMatches**
 
 **Description**:   This function will validate if the title current page matches  the user-provided data. You can also use regular expression in the Input field.
-
 
 **Input Format** : @Expected text
 
@@ -3519,15 +2461,12 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-
-### assertTitleIEquals
-
+**assertTitleIEquals**
 
 **Description**:  This function will validate if the title of the current page is equals the user-provided data. This function will ignore case of user provided data.
 
 **Input Format** : @Expected text
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3536,7 +2475,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-### assertTitleIContains
+**assertTitleIContains**
 
 **Description**:  This function will validate if the title of the current page contains the user-provided data. This function will ignore case of the user-provided data.
 
@@ -3550,7 +2489,7 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
-### assertTitleIEndsWith
+**assertTitleIEndsWith**
 
 **Description**:  This function will validate if the title of the current page ends with the user-provided data. This function will ignore case of the user-provided data.
 
@@ -3564,17 +2503,14 @@ Now the value 50(a+b), will be stored in var.
 | Browser     | Sheet:Column |           |
 | Browser     | %dynamicVar% |           | 
 
+### **<u>Attribute</u>**
 
-## Attribute
-
-### assertElementAttrEquals
+**assertElementAttrEquals**
 
 **Description**: This function will validate if specified attribute for an element is equal to the user-provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3583,14 +2519,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-### assertElementAttrContains
+**assertElementAttrContains**
 
 **Description**:  This function will validate if the specified attribute for an element contains the user-provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3599,14 +2533,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-### assertElementAttrStartsWith
+**assertElementAttrStartsWith**
 
 **Description**:   This function will validate if specified attribute for an element begins with the user-provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3615,15 +2547,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-### assertElementAttrEndsWith
-
+**assertElementAttrEndsWith**
 
 **Description**:   This function will validate if specified attribute for an element ends with user provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3632,16 +2561,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### assertElementAttrMatches
-
+**assertElementAttrMatches**
 
 **Description**:    This function will validate if specified attribute for an element matches with the user-provided data. You can also use regular expression in the Input field.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3650,16 +2575,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### assertElementAttrIEquals
-
+**assertElementAttrIEquals**
 
 **Description**:    This function will validate if specified attribute for an element is equals the user-provided data.This function will ignore case of the user-provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3668,16 +2589,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### assertElementAttrIContains
-
+**assertElementAttrIContains**
 
 **Description**:   This function will validate if specified attribute contains user-provided data.This function will ignore case of the user-provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3686,17 +2603,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-
-### assertElementAttrIStartsWith
-
+**assertElementAttrIStartsWith**
 
 **Description**:    This function will validate if specified attribute for an element begins with the user-provided data. This function will ignore case of the user-provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3705,15 +2617,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-### assertElementAttrIEndsWith
-
+**assertElementAttrIEndsWith**
 
 **Description**:  This function will validate if specified attribute for an element ends with the user-provided data. This function will ignore case of the user-provided data.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3722,16 +2631,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### verifyElementAttribute
-
+**verifyElementAttribute**
 
 **Description**: This function will check if the value of the specified attribute of the element matches the user provided value.
 
 **Input Format** : attributeName attributeValue
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3740,17 +2645,14 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-## Text
+### **<u>Text</u>**
 
-### assertElementTextEquals
-
+**assertElementTextEquals**
 
 **Description**:  This function will validate if a specified element text is equal to the user-provided text.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3759,15 +2661,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-### assertElementTextContains
-
+**assertElementTextContains**
 
 **Description**:  This function will check if an element text contains the expected text.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3776,17 +2675,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-
-
-### assertElementTextStartsWith
+**assertElementTextStartsWith**
 
 **Description**:  This function will validate if specified element text starts with user provided data.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3795,15 +2689,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### assertElementTextEndsWith
+**assertElementTextEndsWith**
 
 **Description**:   This function will validate if the specified element text ends with user-provided data.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3812,17 +2703,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-
-### assertElementTextMatches
-
+**assertElementTextMatches**
 
 **Description**:  This function will validate if a specified element text matches with the user-provided data. You can also use regular expression in the Input field .
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3831,15 +2717,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### assertElementTextIEquals
+**assertElementTextIEquals**
 
 **Description**:  This function will validate if a specified element text is equal to the user-provided data. This function will ignore case of the user-provided data.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3848,14 +2731,12 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-### assertElementTextIContains
+**assertElementTextIContains**
 
 **Description**:  This function will validate if a specified element text contains the user-provided data. This function will ignore case of the user-provided data.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3864,16 +2745,11 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### assertElementTextIStartsWith
+**assertElementTextIStartsWith**
 
 **Description**: This function will validate if a specified element text begins with the user-provided data. This function will ignore case of the user-provided data.
 
-
 **Input Format** : @Expected Text
-
-
-
 
 **Example:**
 
@@ -3883,16 +2759,11 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
-
-### assertElementTextIEndsWith
+**assertElementTextIEndsWith**
 
 **Description**:  This function will validate if a specified element text ends with the user-provided data. This function will ignore case of the user-provided data.
 
-
 **Input Format** : @Expected Text
-
-
-
 
 **Example:**
 
@@ -3902,22 +2773,15 @@ Now the value 50(a+b), will be stored in var.
 | Object     | Sheet:Column |           |
 | Object     | %dynamicVar% |           | 
 
+### **<u>URL</u>**
 
-
-
-## URL
-
-### assertUrlEquals
-
+**assertUrlEquals**
 
 **Description**:This function will validate if the current URL equals the user-provided data.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3925,17 +2789,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   |
 
-### assertUrlContains
-
+**assertUrlContains**
 
 **Description**:This function will validate if the current URL has the user-provided data.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3943,17 +2803,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-### assertUrlStartsWith
-
+**assertUrlStartsWith**
 
 **Description**:This function will validate if the current URL beings with the user-provided data.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3961,18 +2817,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-### assertUrlEndsWith
-
+**assertUrlEndsWith**
 
 **Description**:This function will validate if the current URL text ends with user-provided data.
 
-
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3980,17 +2831,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-### assertUrlMatches
-
+**assertUrlMatches**
 
 **Description**: This function will validate if the current URL matches with the user-provided data. You can also use regular expression in the Input field.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3998,17 +2845,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-### assertUrlIEquals
-
+**assertUrlIEquals**
 
 **Description**: This function will validate if the current URL is equal to the user-provided data. This function will ignore case of user-provided data.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -4016,18 +2859,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-
-### assertUrlIContains
-
+**assertUrlIContains**
 
 **Description**: This function will validate if the current URL has the user-provided data.This function will ignore case of user-provided data.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -4035,17 +2873,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-### assertUrlIStartsWith
-
+**assertUrlIStartsWith**
 
 **Description**: This function will validate if the current URL begins with the user-provided data. This function will ignore case of user provided data.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -4053,19 +2887,13 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-
-
-### assertUrlIEndsWith
-
+**assertUrlIEndsWith**
 
 **Description**: This function will validate if the current URL ends with the user-provided data. This function will ignore case of user-provided data.
 
 **Input Format** : @Url value 
 
-
-
 **Syntax:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -4074,5 +2902,961 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 	%dynamicVar%  |   	   | 
 
 
+# Webservice Actions 
 
+## HTTP Methods
+
+### 1.	postRestRequest
+
+
+**Description**: This function is used to perform POST action on a Rest API.
+
+**Input Format** : @Expected Payload
+
+
+
+**Example:**
+
+| ObjectName | Input                  | Condition |
+|------------|------------------------|-----------|
+| Webservice | @Payload (from Editor) |           |
+| Webservice | Sheet:Column           |           |
+| Webservice | %dynamicVar%           |           |
+
+
+Inputs in the Input column can be either hardcoded , passed inside the JSON editor which is capable of parameterising the Payload (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
+
+
+
+### 2.	putRestRequest
+
+
+**Description**: This function is used to perform PUT action on a Rest API.
+
+**Input Format** : @Expected Payload
+
+
+
+**Example:**
+
+| ObjectName | Input                    | Condition |
+|------------|--------------------------|-----------|
+| Webservice | @Payload (from Editor)   |           |
+| Webservice | Sheet:Column             |           |
+| Webservice | %dynamicVar%             |           |
+
+
+Inputs in the Input column can be either hardcoded , passed inside the JSON editor which is capable of parameterising the Payload (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+
+
+### 3.	postSoapRequest
+
+**Description**: This function is used to perform POST action on a SOAP API.
+
+**Input Format** : @Expected Payload
+
+
+
+**Example:**
+
+| ObjectName | Input                  | Condition |
+|------------|------------------------|-----------|
+| Webservice | @Payload (from Editor) |           |
+| Webservice | Sheet:Column           |			  | 
+| Webservice | %dynamicVar%           |           |
+
+Inputs in the Input column can be either hardcoded , passed inside the XML editor which is capable of parameterising the Payload (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
+
+
+
+### 4.	getRestRequest
+
+**Description**: This function is used to perform GET action on a Rest API.
+
+
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice |              |           |
+
+
+
+### 5.	deleteRestRequest
+
+
+**Description**:  This function is used to perform DELETE action on a Rest API.
+
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice |              |           |
+
+
+
+## Assertions
+
+### 6.	assertResponseCode
+
+
+**Description**: This function is used to validate the response code of SOAP/REST response.
+
+**Input Format** : @Expected code
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @Code        |           |
+| Webservice | Sheet:Column |           |
+| Webservice | %dynamicVar% |           |
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+
+### 7.	assertResponseMessage
+
+
+**Description**: This function is used to validate the response message of SOAP/REST response.
+
+
+**Input Format** : @Expected message
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @Message     |           |
+| Webservice | Sheet:Column |           |
+| Webservice | %dynamicVar% |           |
+
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+
+
+### 8.	assertResponsebodycontains
+
+
+**Description**: This function is used to validate whether the response body of SOAP/REST request contains an expected text or not.
+
+**Input Format** : @Expected Text
+
+
+
+**Example:**
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @Text        |           |
+| Webservice | Sheet:Column |           |
+| Webservice | %dynamicVar% |           |
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+
+
+
+### 9.	assertJSONelementEquals
+
+
+**Description**:  This function is used to validate whether a certain JSON tag of the response body of REST request contains an expected text or not.
+
+**Input Format** : @Expected Text
+
+**Condition Format** : JSON Path of the tag
+
+**Example:**
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @Text        | JSON Path |
+| Webservice | Sheet:Column | JSON Path |
+| Webservice | %dynamicVar% | JSON Path |
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+The Condition expects a JSON Path in the format : $.JSONPath. Please follow the example in Appendix I.
+
+
+
+
+### 10.	assertXMLelementEquals
+
+
+**Description**: This function is used to validate whether a certain XML tag of the response body of SOAP request contains an expected text or not.
+
+**Input Format** : @Expected Text
+
+**Condition Format**: XPath of the tag
+
+
+**Example:**
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @Text        | XPath     |
+| Webservice | Sheet:Column | XPath     |
+| Webservice | %dynamicVar% | XPath     |
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+The Condition expects a XPath in the format : /Parent/Child/text(). Please follow the example in Appendix II.
+
+
+
+
+
+## Store Data
+
+
+
+### 11.	storeJSONelementInDataSheet
+
+
+**Description**: This function is used to store a certain JSON tag value inside the response body of REST request, into a respective column of a given datasheet.
+
+**Input Format** : @Expected datasheet name:column name
+
+**Condition Format**: JSONPath of the tag
+
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | Sheet:Column | JSON Path |
+
+Note: Ensure that your data sheet doesn't contain column names with spaces. 
+
+The Condition expects a JSON Path in the format : $.JSONPath. Please follow the example in Appendix I.
+
+
+
+
+
+### 12.	storeXMLelementInDataSheet
+
+
+**Description**: This function is used to store a certain XML tag value inside the response body of SOAP request, into a respective column of a given datasheet.
+
+**Input Format** : @Expected datasheet name:column name
+
+**Condition Format**: XPath of the tag
+
+
+
+**Example:**
+
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | Sheet:Column | XPath     |
+
+
+Note: Ensure that your data sheet doesn't contain column names with spaces. 
+
+The Condition expects an XPath in the format : /Parent/Child/text(). Please follow the example in Appendix II.
+
+
+
+
+### 13.	storeJSONelement
+
+
+**Description**: This function is used to store a certain JSON tag value inside the response body of REST request, into a variable.
+
+**Input Format** : @JSONPath of the tag
+
+**Condition Format**: %variable name%
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @Json Path   | %var%     |
+| Webservice | Sheet:Column | %var%     |
+| Webservice | %dynamicVar% | %var%     |
+
+The Input expects a JSON Path in the format : $.JSONPath. Please follow the example in Appendix I.
+
+The Condition expects the name of a variable in this format : %var% where ‘var’ is the variable name.
+
+
+
+
+### 14.	storeXMLelement
+
+
+**Description**: This function is used to store a certain XML tag value inside the response body of SOAP request, into a variable.
+
+**Input Format** : @XPath of the tag
+
+**Condition Format**: %variable name%
+
+
+
+**Example:**
+
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @XPath       | %var%     |
+| Webservice | Sheet:Column | %var%     |
+| Webservice | %dynamicVar% | %var%     |
+
+
+The Input expects an XPath in the format : /Parent/Child/text(). Please follow the example in Appendix II.
+
+The Condition expects the name of a variable in this format : %var% where ‘var’ is the variable name.
+
+
+### 15.	storeResponseBodyInDataSheet
+
+
+**Description**: This function is used to store the response body of SOAP/REST request, into a respective column of a given datasheet.
+
+**Input Format** : @Expected datasheet name:column name
+
+
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | Sheet:Column |           |
+
+Note: Ensure that your data sheet doesn't contain column names with spaces. 
+
+
+
+### 16.	storeHeaderElementByName
+
+
+**Description**: This function is used to store a Header Value of the response of SOAP/REST request, into a variable.
+
+**Input Format** : @Header Name
+
+**Condition Format** : %variable name%
+
+
+
+**Example:**
+
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice | @Header Name | %var%     |
+| Webservice | Sheet:Column | %var%     |
+| Webservice | %dynamicVar% | %var%     |
+
+
+## Common Methods
+
+
+### 17.	setEndPoint
+
+
+**Description**: This function is used to set the End Point for a Rest/SOAP API. 
+
+
+**Input Format** : @End point
+
+
+
+**Example:**
+
+
+
+| ObjectName  | Input                    | Condition |
+|-------------|--------------------------|-----------|
+| Webservice  | @EndPoint (from Editor)  |           |
+| Webservice  | Sheet:Column             |           |
+| Webservice  | %dynamicVar%             |           |
+
+Inputs in the Input column can be either hardcoded , passed inside the Endpoint editor which is capable of parameterising the Endpoint (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
+
+
+
+### 18.	addHeader
+
+
+**Description**:  This function is used to add a header for a Rest/SOAP API request.
+
+**Input Format** : @HeaderName=HeaderValue
+
+
+**Example:**
+
+
+
+| ObjectName | Input                           | Condition |
+|------------|---------------------------------|-----------|
+| Webservice | @HeaderName=HeaderValue         |           |
+| Webservice | Sheet:Column                    |           |
+| Webservice | %dynamicVar%                    |           |
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
+
+
+
+
+### 19.	closeConnection
+
+
+**Description**: This function is used to close a connection for a Rest/SOAP API request.
+
+
+**Example:**
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Webservice |              |           |
+
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+
+
+### 20.	setBasicAuthorization
+
+
+**Description**: This function is used to set Basic Authorization for a Rest/SOAP API request.
+
+**Input Format** : @EncryptedAuthorizationDetails
+
+
+
+**Example:**
+
+
+
+| ObjectName | Input                           | Condition |
+|------------|---------------------------------|-----------|
+| Webservice | @ EncryptedAuthorizationDetails |           |
+| Webservice | Sheet:Column                    |           |
+| Webservic  | %dynamicVar%                    |           |
+
+
+Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
+
+
+### Appendix I
+
+#### JSON Path Example :
+
+JSON Body :
+
+```JSON
+{ 
+   "name":"TestName",
+   "salary":"12300",
+   "age":"29"
+}
+```
+
+JSON Path for retrieving “TestName” is `$.name` 
+
+
+### Appendix II
+
+#### XPath Example :
+
+XML Body :
+
+```xml
+<root xmlns:foo="http://www.foo.org/" xmlns:bar="http://www.bar.org">
+	<actors>
+		<actor id="1">Christian Bale</actor>
+		<actor id="2">Liam Neeson</actor>
+		<actor id="3">Michael Caine</actor>
+	</actors>
+</root>
+```
+
+XPath for retrieving “Liam Neeson” is `/root/actors/actor[2]/text()` or simply `//actor[2]/text()` 
+
+
+
+### Appendix III
+
+#### How a complete Request Test Case should look like -
+
+1.	A request should contain a `setEndPoint` action. This action is always marked in blue.
+ 
+2.	A request should contain an HTTP Method . This action is always marked in green.
+ 
+3.	A request should contain a `closeConnection` action. This action is always marked in brown.
+
+ 
+
+### Appendix IV
+
+#### Troubleshooting :
+1.	If you get an error like this :
+
+`PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target` - You need to add the certificate of the application whose APIs you are trying to test.
+
+To add the certificate follow the steps below :
+
+a.	Download the certificate
+b.	Import the Trusted Root Certificate into your cacerts keystore, using following command :
+`keytool -import -trustcacerts -keystore $JAVA_HOME/jre/lib/security/cacerts -storepass changeit -alias Root -import -file mycertificate.pem`
+
+
+
+# Mobile
+
+## Gesture
+
+### swipeRight
+
+
+**Description**: This function will swipe right (from left)
+
+**Input Format** : @start,end (for example, @10,80 10-10 % of width, 80 -80 % of width)
+
+**Input is Optional**
+
+**Screenshot** : No
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
+
+
+
+### swipeLeft
+
+
+**Description**: This function will swipe left (from right)
+
+**Input Format** :@start,end (for example, @80,10 10-10 % of width, 80 -80 % of width)
+
+**Input is Optional**
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
+
+
+
+### swipeDown
+
+**Description**: This function will swipe down (from Top).
+
+**Input Format** : @start,end (for example, @10,80 10-10 % of height, 80 -80 % of height)
+
+**Input is Optional**
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           | 
+
+
+
+### swipeUp
+
+**Description**: This function will swipe up (from bottom)
+
+**Input Format** :@start,end (for example, @80,10 10-10 % of height, 80 -80 % of height)
+
+**Input is Optional**
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           | 
+
+
+
+## Basic
+
+### tap
+
+
+**Description**:  Convenience method for tapping the center of an element on the screen
+
+**Parameters** : fingers- number of fingers/appendages to tap with element - element to tap duration - how long between pressing down, and lifting fingers/appendages.
+
+**Input Format** :@no.of.fingers ,time in seconds [1,1]
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Mobile     |              |           |
+| Mobile     | @value       |           |
+| Mobile     | Sheet:Column |           |
+| Mobile     | %dynamicVar% |           | 
+ 
+
+
+### tapAt
+
+
+**Description**: Convenience method for tapping a position on the screen
+
+**Parameters** : fingers- number of fingers/appendages to tap with x - x coordinate y - y coordinate duration - how long between pressing down, and lifting fingers/appendages
+
+**Input Format** :@no.of.fingers,x,y,time_in_seconds [1,50,60,1]
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           | 
+
+
+
+### zoom
+
+
+**Description**: Convenience method for zooming in on an element on the screen. "zooming in" refers to the action of two appendages pressing the screen and sliding away from each other.
+
+**NOTE**: This convenience method slides touches away from the element, if this would happen to place one of them off the screen, appium will return an outOfBounds error. In such a case, revert to using the MultiTouchAction api instead of this method.
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Mobile     |              |           |
+
+
+
+### pinch
+
+
+**Description**: Convenience method for pinching an element on the screen. "pinching" refers to the action of two appendages pressing the screen and sliding towards each other.
+
+**NOTE**: This convenience method places the initial touches around the element, if this would happen to place one of them off the screen, appium will return an outOfBounds error. In such a case, revert to using the MultiTouchAction api instead of this method.
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Mobile     |              |           |
+
+
+
+### toggleLocationServices
+
+
+**Description**:  This function will toggle location Services from your settings.
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### zoomAt
+
+
+**Description**: This function will zoom at the user-provided location.
+
+**Input Format** : @x,y
+
+The x,y coordinates are given in the input column
+
+**Example:**
+
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           | 
+
+
+
+### pinchAt
+
+
+**Description**: This function will pinch at the user-provided location.
+
+**Input Format** :@x,y
+
+The x,y coordinates are given in the input column
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
+
+
+
+### lockScreen
+
+
+**Description**: This function will lock the device (bring it to the lock screen) for a given number of seconds
+
+**Input Format** : @time in seconds
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
+
+
+
+### switchContext
+
+
+**Description**: This function will switch context of the driver
+
+**Input Format** : @Context to switch
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
+
+
+
+### launchApp
+
+
+**Description**: This function will launch the application which was provided in the emulator Capabilities when creating session.
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### installApp
+
+
+**Description**: This function will install an application on the mobile device.
+
+**Input Format** : @path of the apk or app 
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
+
+
+
+### hideKeyboard
+
+
+**Description**: This function will hide the software keyboard .
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### resetApp
+
+
+**Description**:This function will reset the currently running application (given in emulator Capabilities) for the current session. 
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### clear
+
+
+**Description**: This function is used to clear the object's text
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Object     |              |           |
+
+
+
+### openNotifications
+
+
+**Description**: This function opens the notification view in the device.
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+## Key Actions
+
+### mobile_back
+
+
+**Description**: This action is used to traverse back to the previous page.
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### settings
+
+
+**Description**:  MakThis function will press settings key [Android]
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### search
+
+
+**Description**: This function will press Search key
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### enter
+
+
+**Description**: This function will press the Enter key [Android].
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### menu
+
+
+**Description**: This function will press the Menu key [Android].
+
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### home
+
+
+**Description**: This function will press the Home key [Android].
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
+
+
+
+### setKey
+
+
+**Description**: This function will press the given key [Android]
+
+**Input Format** : @AndroidKeyCode [http://appium.github.io/javaclient/io/appium/java_client/android/AndroidKeyCode.html]
+
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
 
