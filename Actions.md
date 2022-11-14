@@ -1208,7 +1208,6 @@ To switch to a new frame, you can either go for these actions or you can set the
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Object     |        |          |
-|
 
 ### **<u>Table</u>**
 
