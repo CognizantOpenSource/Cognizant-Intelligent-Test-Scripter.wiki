@@ -4370,7 +4370,7 @@ or App Location.
 | App        |              |           |
 
 
-## Layout Validation (Look & Feel Commands)
+## Layout Validation 
 
 ### **<u>CSS properties</u>**
 
