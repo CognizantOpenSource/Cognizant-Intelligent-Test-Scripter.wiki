@@ -1,95 +1,8 @@
 ## **Contents**
-* [Shortcuts](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Shortcuts)
-* [Web-Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Web-Actions)
-* [WebService-Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Webservice-actions)
-* [Mobile-Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Mobile)
-
-## Shortcuts
-
-**File Menu**
-
-| Shortcut Keys    | Description              |
-|------------------|--------------------------|
-| Ctrl + Shift + N | Create a new project     |           
-| Ctrl +Shift+ O   | Open an existing project |           
-| Ctrl +Shift+ S   | Save All                 |           
-| F1               | Open Help File           |
-
-**Launch Utilities**
-
-| Shortcut Keys  | Description                                 |
-|----------------|---------------------------------------------|
-| Ctrl + Alt +p  | Start Spy from the UI and open Spy window   |           
-| Ctrl + Alt +H  | Start Heal from the UI and open Heal window |           
-| Alt+S          | To start Spy during Heal                    |           
-| Ctrl + Alt + I | start Image Spy                             |
-| Ctrl + Alt + M | start Mobile Spy                            |           
-| Ctrl + Alt + R | start Recording                             |
-
-**Navigation**
-
-| Shortcut Keys   | Description                      |
-|-----------------|----------------------------------|
-| Alt+ shift + N  | Navigate to TEST DESIGN panel    |           
-| Alt+ shift + E  | Navigate to TEST EXECUTION panel |           
-| Alt+ shift + D  | Navigate to DASHBOARD            |           
-| Alt+ shift + A  | Adjust UI                        |
-
-**Workspace**
-
-| Shortcut Keys | Description       |
-|---------------|-------------------|
-| Ctrl + Plus   | Add row           |           
-| Ctrl + Minus  | Delete rows       |           
-| Ctrl + B      | Toggle Breakpoint |           
-| Ctrl + /      | Toggle Comment    |
-
-**Test Data Table**
-
-| Shortcut Keys     | Description            |
-|-------------------|------------------------|
-| Ctrl + Plus       | Add row                |           
-| Ctrl + Minus      | Remove row           |           
-| Left Double Click | Edit header/ cell data |
-
-**Common**
-
-| Shortcut Keys | Description |
-|---------------|-------------|
-| F2            | Rename      |           
-| Del           | Delete      |           
-| Ctrl + X      | Cut         |           
-| Ctrl + C      | Copy        |
-| Ctrl + V      | Paste       |
-
-**Help**
-
-| Shortcut Keys | Description              |
-|---------------|--------------------------|
-| F1            | Open Help File           |           
-| F3            | To go to next search     |           
-| Shift +F3     | To go to previous search |           
-| F5            | Reload                   |
-
-**Mobile Spy**
-
-| Shortcut Keys  | Description                                |
-|----------------|--------------------------------------------|
-| Ctrl + Alt+M   | Open Mobile Spy                            |           
-| Alt + F4       | Exit Mobile Spy                            |           
-| Ctrl + L       | Load the Screen of connected device        |           
-| Ctrl + Alt + M | Map the current view to the Selected Page  |
-| Ctrl + Alt + L | Load the mapped View from Selected Page    |           
-| Ctrl + o       | Load a View from a selected file           |  
-
-**Others**
-
-| Shortcut Keys    | Description               |
-|------------------|---------------------------|
-| F9               | show Log                  |           
-| Ctrl + Shift + E | Launch Exploratory Ribbon |           
-| Ctrl+ Alt + S    | Open Run settings         |           
-
+* [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Web-Actions)
+* [WebService Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Webservice-actions)
+* [Mobile Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Mobile)
+* [WebPage Performance Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#WebPage-Performance-Actions)
 
 ## Web-Actions
 ### **<u>Basic</u>**
@@ -2901,18 +2814,15 @@ Now the value 50(a+b), will be stored in var.
 |   Browser     | 		Sheet:Column  |   	   |
 |   Browser     | 	%dynamicVar%  |   	   | 
 
-# Webservice Actions 
+## Webservice Actions 
 
-## HTTP Methods
+### **<u>HTTP Methods</u>**
 
-### 1.	postRestRequest
-
+* **postRestRequest**
 
 **Description**: This function is used to perform POST action on a Rest API.
 
 **Input Format** : @Expected Payload
-
-
 
 **Example:**
 
@@ -2922,19 +2832,13 @@ Now the value 50(a+b), will be stored in var.
 | Webservice | Sheet:Column           |           |
 | Webservice | %dynamicVar%           |           |
 
-
 Inputs in the Input column can be either hardcoded , passed inside the JSON editor which is capable of parameterising the Payload (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
 
-
-
-### 2.	putRestRequest
-
+* **putRestRequest**
 
 **Description**: This function is used to perform PUT action on a Rest API.
 
 **Input Format** : @Expected Payload
-
-
 
 **Example:**
 
@@ -2944,18 +2848,13 @@ Inputs in the Input column can be either hardcoded , passed inside the JSON edit
 | Webservice | Sheet:Column             |           |
 | Webservice | %dynamicVar%             |           |
 
-
 Inputs in the Input column can be either hardcoded , passed inside the JSON editor which is capable of parameterising the Payload (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
 
-
-
-### 3.	postSoapRequest
+* **postSoapRequest**
 
 **Description**: This function is used to perform POST action on a SOAP API.
 
 **Input Format** : @Expected Payload
-
-
 
 **Example:**
 
@@ -2967,42 +2866,29 @@ Inputs in the Input column can be either hardcoded , passed inside the JSON edit
 
 Inputs in the Input column can be either hardcoded , passed inside the XML editor which is capable of parameterising the Payload (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
 
-
-
-### 4.	getRestRequest
+* **getRestRequest**
 
 **Description**: This function is used to perform GET action on a Rest API.
 
-
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Webservice |              |           |
 
-
-
-### 5.	deleteRestRequest
-
+* **deleteRestRequest**
 
 **Description**:  This function is used to perform DELETE action on a Rest API.
 
-
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Webservice |              |           |
 
+### **<u>Assertions</u>**
 
-
-## Assertions
-
-### 6.	assertResponseCode
-
+* **assertResponseCode**
 
 **Description**: This function is used to validate the response code of SOAP/REST response.
 
@@ -3018,12 +2904,9 @@ Inputs in the Input column can be either hardcoded , passed inside the XML edito
 
 Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
 
-
-### 7.	assertResponseMessage
-
+* **assertResponseMessage**
 
 **Description**: This function is used to validate the response message of SOAP/REST response.
-
 
 **Input Format** : @Expected message
 
@@ -3035,22 +2918,15 @@ Inputs in the Input column can be either hardcoded , passed from the data sheet 
 | Webservice | Sheet:Column |           |
 | Webservice | %dynamicVar% |           |
 
-
 Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
 
-
-
-### 8.	assertResponsebodycontains
-
+* **assertResponsebodycontains**
 
 **Description**: This function is used to validate whether the response body of SOAP/REST request contains an expected text or not.
 
 **Input Format** : @Expected Text
 
-
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3060,11 +2936,7 @@ Inputs in the Input column can be either hardcoded , passed from the data sheet 
 
 Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
 
-
-
-
-### 9.	assertJSONelementEquals
-
+* **assertJSONelementEquals**
 
 **Description**:  This function is used to validate whether a certain JSON tag of the response body of REST request contains an expected text or not.
 
@@ -3073,7 +2945,6 @@ Inputs in the Input column can be either hardcoded , passed from the data sheet 
 **Condition Format** : JSON Path of the tag
 
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3085,11 +2956,7 @@ Inputs in the Input column can be either hardcoded , passed from the data sheet 
 
 The Condition expects a JSON Path in the format : $.JSONPath. Please follow the example in Appendix I.
 
-
-
-
-### 10.	assertXMLelementEquals
-
+* **assertXMLelementEquals**
 
 **Description**: This function is used to validate whether a certain XML tag of the response body of SOAP request contains an expected text or not.
 
@@ -3097,9 +2964,7 @@ The Condition expects a JSON Path in the format : $.JSONPath. Please follow the 
 
 **Condition Format**: XPath of the tag
 
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3111,24 +2976,15 @@ Inputs in the Input column can be either hardcoded , passed from the data sheet 
 
 The Condition expects a XPath in the format : /Parent/Child/text(). Please follow the example in Appendix II.
 
+### **<u>Store Data</u>**
 
-
-
-
-## Store Data
-
-
-
-### 11.	storeJSONelementInDataSheet
-
+* **storeJSONelementInDataSheet**
 
 **Description**: This function is used to store a certain JSON tag value inside the response body of REST request, into a respective column of a given datasheet.
 
 **Input Format** : @Expected datasheet name:column name
 
 **Condition Format**: JSONPath of the tag
-
-
 
 **Example:**
 
@@ -3140,12 +2996,7 @@ Note: Ensure that your data sheet doesn't contain column names with spaces.
 
 The Condition expects a JSON Path in the format : $.JSONPath. Please follow the example in Appendix I.
 
-
-
-
-
-### 12.	storeXMLelementInDataSheet
-
+* **storeXMLelementInDataSheet**
 
 **Description**: This function is used to store a certain XML tag value inside the response body of SOAP request, into a respective column of a given datasheet.
 
@@ -3153,33 +3004,23 @@ The Condition expects a JSON Path in the format : $.JSONPath. Please follow the 
 
 **Condition Format**: XPath of the tag
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Webservice | Sheet:Column | XPath     |
 
-
 Note: Ensure that your data sheet doesn't contain column names with spaces. 
 
 The Condition expects an XPath in the format : /Parent/Child/text(). Please follow the example in Appendix II.
 
-
-
-
-### 13.	storeJSONelement
-
+* **storeJSONelement**
 
 **Description**: This function is used to store a certain JSON tag value inside the response body of REST request, into a variable.
 
 **Input Format** : @JSONPath of the tag
 
 **Condition Format**: %variable name%
-
 
 **Example:**
 
@@ -3193,11 +3034,7 @@ The Input expects a JSON Path in the format : $.JSONPath. Please follow the exam
 
 The Condition expects the name of a variable in this format : %var% where ‘var’ is the variable name.
 
-
-
-
-### 14.	storeXMLelement
-
+* **storeXMLelement**
 
 **Description**: This function is used to store a certain XML tag value inside the response body of SOAP request, into a variable.
 
@@ -3205,11 +3042,7 @@ The Condition expects the name of a variable in this format : %var% where ‘var
 
 **Condition Format**: %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3217,21 +3050,15 @@ The Condition expects the name of a variable in this format : %var% where ‘var
 | Webservice | Sheet:Column | %var%     |
 | Webservice | %dynamicVar% | %var%     |
 
-
 The Input expects an XPath in the format : /Parent/Child/text(). Please follow the example in Appendix II.
 
 The Condition expects the name of a variable in this format : %var% where ‘var’ is the variable name.
 
-
-### 15.	storeResponseBodyInDataSheet
-
+* **storeResponseBodyInDataSheet**
 
 **Description**: This function is used to store the response body of SOAP/REST request, into a respective column of a given datasheet.
 
 **Input Format** : @Expected datasheet name:column name
-
-
-
 
 **Example:**
 
@@ -3241,10 +3068,7 @@ The Condition expects the name of a variable in this format : %var% where ‘var
 
 Note: Ensure that your data sheet doesn't contain column names with spaces. 
 
-
-
-### 16.	storeHeaderElementByName
-
+* **storeHeaderElementByName**
 
 **Description**: This function is used to store a Header Value of the response of SOAP/REST request, into a variable.
 
@@ -3252,11 +3076,7 @@ Note: Ensure that your data sheet doesn't contain column names with spaces.
 
 **Condition Format** : %variable name%
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
@@ -3264,23 +3084,15 @@ Note: Ensure that your data sheet doesn't contain column names with spaces.
 | Webservice | Sheet:Column | %var%     |
 | Webservice | %dynamicVar% | %var%     |
 
+### **<u>Common Methods</u>**
 
-## Common Methods
-
-
-### 17.	setEndPoint
-
+* **setEndPoint**
 
 **Description**: This function is used to set the End Point for a Rest/SOAP API. 
 
-
 **Input Format** : @End point
 
-
-
 **Example:**
-
-
 
 | ObjectName  | Input                    | Condition |
 |-------------|--------------------------|-----------|
@@ -3290,19 +3102,13 @@ Note: Ensure that your data sheet doesn't contain column names with spaces.
 
 Inputs in the Input column can be either hardcoded , passed inside the Endpoint editor which is capable of parameterising the Endpoint (Press ctrl+space to see the list of variables available ), passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
 
-
-
-### 18.	addHeader
-
+* **addHeader**
 
 **Description**:  This function is used to add a header for a Rest/SOAP API request.
 
 **Input Format** : @HeaderName=HeaderValue
 
-
 **Example:**
-
-
 
 | ObjectName | Input                           | Condition |
 |------------|---------------------------------|-----------|
@@ -3312,39 +3118,25 @@ Inputs in the Input column can be either hardcoded , passed inside the Endpoint 
 
 Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example. 
 
-
-
-
-### 19.	closeConnection
-
+* **closeConnection**
 
 **Description**: This function is used to close a connection for a Rest/SOAP API request.
 
-
 **Example:**
-
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Webservice |              |           |
 
-
 Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
 
-
-
-### 20.	setBasicAuthorization
-
+* **setBasicAuthorization**
 
 **Description**: This function is used to set Basic Authorization for a Rest/SOAP API request.
 
 **Input Format** : @EncryptedAuthorizationDetails
 
-
-
 **Example:**
-
-
 
 | ObjectName | Input                           | Condition |
 |------------|---------------------------------|-----------|
@@ -3352,13 +3144,11 @@ Inputs in the Input column can be either hardcoded , passed from the data sheet 
 | Webservice | Sheet:Column                    |           |
 | Webservic  | %dynamicVar%                    |           |
 
-
 Inputs in the Input column can be either hardcoded , passed from the data sheet (datasheet name : column name) or passed from a variable value (%variable name%), as given in the above example.
 
+### **<u>Appendix I</u>**
 
-### Appendix I
-
-#### JSON Path Example :
+* **JSON Path Example :**
 
 JSON Body :
 
@@ -3373,9 +3163,9 @@ JSON Body :
 JSON Path for retrieving “TestName” is `$.name` 
 
 
-### Appendix II
+### **<u>Appendix II</u>**
 
-#### XPath Example :
+* **XPath Example :**
 
 XML Body :
 
@@ -3391,11 +3181,9 @@ XML Body :
 
 XPath for retrieving “Liam Neeson” is `/root/actors/actor[2]/text()` or simply `//actor[2]/text()` 
 
+### **<u>Appendix III</u>**
 
-
-### Appendix III
-
-#### How a complete Request Test Case should look like -
+* **How a complete Request Test Case should look like -**
 
 1.	A request should contain a `setEndPoint` action. This action is always marked in blue.
  
@@ -3403,11 +3191,10 @@ XPath for retrieving “Liam Neeson” is `/root/actors/actor[2]/text()` or simp
  
 3.	A request should contain a `closeConnection` action. This action is always marked in brown.
 
- 
+### **<u>Appendix IV</u>**
 
-### Appendix IV
+* **Troubleshooting :**
 
-#### Troubleshooting :
 1.	If you get an error like this :
 
 `PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target` - You need to add the certificate of the application whose APIs you are trying to test.
@@ -3418,14 +3205,11 @@ a.	Download the certificate
 b.	Import the Trusted Root Certificate into your cacerts keystore, using following command :
 `keytool -import -trustcacerts -keystore $JAVA_HOME/jre/lib/security/cacerts -storepass changeit -alias Root -import -file mycertificate.pem`
 
+## Mobile
 
-
-# Mobile
-
-## Gesture
+### **<u>Gestures</u>**
 
 * **swipeRight**
-
 
 **Description**: This function will swipe right (from left)
 
@@ -3434,7 +3218,6 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 **Input is Optional**
 
 **Screenshot** : No
-
 
 **Example:**
 
@@ -3445,10 +3228,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           |
 
-
-
 * **swipeLeft**
-
 
 **Description**: This function will swipe left (from right)
 
@@ -3464,8 +3244,6 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 | Browser    | @value       |           |
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           |
-
-
 
 * **swipeDown**
 
@@ -3484,8 +3262,6 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           | 
 
-
-
 * **swipeUp**
 
 **Description**: This function will swipe up (from bottom)
@@ -3493,7 +3269,6 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 **Input Format** :@start,end (for example, @80,10 10-10 % of height, 80 -80 % of height)
 
 **Input is Optional**
-
 
 **Example:**
 
@@ -3504,19 +3279,15 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           | 
 
-
-
-## Basic
+### **<u>Basic</u>**
 
 * **tap**
-
 
 **Description**:  Convenience method for tapping the center of an element on the screen
 
 **Parameters** : fingers- number of fingers/appendages to tap with element - element to tap duration - how long between pressing down, and lifting fingers/appendages.
 
 **Input Format** :@no.of.fingers ,time in seconds [1,1]
-
 
 **Example:**
 
@@ -3527,17 +3298,13 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 | Mobile     | Sheet:Column |           |
 | Mobile     | %dynamicVar% |           | 
  
-
-
 * **tapAt**
-
 
 **Description**: Convenience method for tapping a position on the screen
 
 **Parameters** : fingers- number of fingers/appendages to tap with x - x coordinate y - y coordinate duration - how long between pressing down, and lifting fingers/appendages
 
 **Input Format** :@no.of.fingers,x,y,time_in_seconds [1,50,60,1]
-
 
 **Example:**
 
@@ -3547,10 +3314,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           | 
 
-
-
 * **zoom**
-
 
 **Description**: Convenience method for zooming in on an element on the screen. "zooming in" refers to the action of two appendages pressing the screen and sliding away from each other.
 
@@ -3562,15 +3326,11 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 |------------|--------------|-----------|
 | Mobile     |              |           |
 
-
-
 * **pinch**
-
 
 **Description**: Convenience method for pinching an element on the screen. "pinching" refers to the action of two appendages pressing the screen and sliding towards each other.
 
 **NOTE**: This convenience method places the initial touches around the element, if this would happen to place one of them off the screen, appium will return an outOfBounds error. In such a case, revert to using the MultiTouchAction api instead of this method.
-
 
 **Example:**
 
@@ -3578,13 +3338,9 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 |------------|--------------|-----------|
 | Mobile     |              |           |
 
-
-
 * **toggleLocationServices**
 
-
 **Description**:  This function will toggle location Services from your settings.
-
 
 **Example:**
 
@@ -3592,10 +3348,7 @@ b.	Import the Trusted Root Certificate into your cacerts keystore, using followi
 |------------|--------------|-----------|
 | Browser    |              |           |
 
-
-
 * **zoomAt**
-
 
 **Description**: This function will zoom at the user-provided location.
 
@@ -3605,17 +3358,13 @@ The x,y coordinates are given in the input column
 
 **Example:**
 
-
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    | @value       |           |
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           | 
 
-
-
 * **pinchAt**
-
 
 **Description**: This function will pinch at the user-provided location.
 
@@ -3631,16 +3380,12 @@ The x,y coordinates are given in the input column
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           |
 
-
-
 * **lockScreen**
-
 
 **Description**: This function will lock the device (bring it to the lock screen) for a given number of seconds
 
 **Input Format** : @time in seconds
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3649,16 +3394,12 @@ The x,y coordinates are given in the input column
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           |
 
-
-
 * **switchContext**
-
 
 **Description**: This function will switch context of the driver
 
 **Input Format** : @Context to switch
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
@@ -3667,13 +3408,9 @@ The x,y coordinates are given in the input column
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           |
 
-
-
 * **launchApp**
 
-
 **Description**: This function will launch the application which was provided in the emulator Capabilities when creating session.
-
 
 **Example:**
 
@@ -3681,10 +3418,7 @@ The x,y coordinates are given in the input column
 |------------|--------------|-----------|
 | Browser    |              |           |
 
-
-
 * **installApp**
-
 
 **Description**: This function will install an application on the mobile device.
 
@@ -3698,27 +3432,19 @@ The x,y coordinates are given in the input column
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           |
 
-
-
 * **hideKeyboard**
-
 
 **Description**: This function will hide the software keyboard .
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    |              |           |
-
-
 
 * **resetApp**
 
-
 **Description**:This function will reset the currently running application (given in emulator Capabilities) for the current session. 
-
 
 **Example:**
 
@@ -3726,13 +3452,9 @@ The x,y coordinates are given in the input column
 |------------|--------------|-----------|
 | Browser    |              |           |
 
-
-
 * **clear**
 
-
 **Description**: This function is used to clear the object's text
-
 
 **Example:**
 
@@ -3740,100 +3462,71 @@ The x,y coordinates are given in the input column
 |------------|--------------|-----------|
 | Object     |              |           |
 
-
-
 * **openNotifications**
-
 
 **Description**: This function opens the notification view in the device.
 
-
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    |              |           |
 
-
-
-## Key Actions
+### **<u>Key Actions</u>**
 
 * **mobile_back**
 
-
 **Description**: This action is used to traverse back to the previous page.
-
 
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    |              |           |
-
-
 
 * **settings**
 
-
 **Description**:  MakThis function will press settings key [Android]
-
 
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    |              |           |
-
-
 
 * **search**
 
-
 **Description**: This function will press Search key
-
 
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    |              |           |
-
-
 
 * **enter**
 
-
 **Description**: This function will press the Enter key [Android].
-
 
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    |              |           |
-
-
 
 * **menu**
 
-
 **Description**: This function will press the Menu key [Android].
-
-
 
 **Example:**
 
 | ObjectName | Input        | Condition |
 |------------|--------------|-----------|
 | Browser    |              |           |
-
-
 
 * **home**
 
-
 **Description**: This function will press the Home key [Android].
-
 
 **Example:**
 
@@ -3841,15 +3534,11 @@ The x,y coordinates are given in the input column
 |------------|--------------|-----------|
 | Browser    |              |           |
 
-
-
 * **setKey**
-
 
 **Description**: This function will press the given key [Android]
 
 **Input Format** : @AndroidKeyCode [http://appium.github.io/javaclient/io/appium/java_client/android/AndroidKeyCode.html]
-
 
 **Example:**
 
@@ -3859,3 +3548,28 @@ The x,y coordinates are given in the input column
 | Browser    | Sheet:Column |           |
 | Browser    | %dynamicVar% |           |
 
+## WebPage Performance Actions
+
+* **capturePageTimings**
+
+**Description**: This action captures page navigation and resource timings parameters of the web page last opened using Open action and stores it in the report and HAR.
+
+**Input Format** : @Page Name
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    | @value       |           |
+| Browser    | Sheet:Column |           |
+| Browser    | %dynamicVar% |           |
+
+* **ClearCache**
+
+**Description**: Clears browser's data for example cookies.
+
+**Example:**
+
+| ObjectName | Input        | Condition |
+|------------|--------------|-----------|
+| Browser    |              |           |
