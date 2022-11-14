@@ -4,7 +4,7 @@
 * [Mobile Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#Mobile)
 * [WebPage Performance Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#WebPage-Performance-Actions)
 
-## Web-Actions
+## Web Actions
 ### **<u>Basic</u>**
 
 * **Set**
@@ -3205,7 +3205,7 @@ a.	Download the certificate
 b.	Import the Trusted Root Certificate into your cacerts keystore, using following command :
 `keytool -import -trustcacerts -keystore $JAVA_HOME/jre/lib/security/cacerts -storepass changeit -alias Root -import -file mycertificate.pem`
 
-## Mobile
+## Mobile Actions
 
 ### **<u>Gestures</u>**
 
