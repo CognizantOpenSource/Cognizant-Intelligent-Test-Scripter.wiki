@@ -3576,7 +3576,7 @@ The x,y coordinates are given in the input column
 |------------|--------------|-----------|
 | Browser    |              |           |
 
-## Accessibility
+## Accessibility Testing
 
 * **testAccessibility**
 
