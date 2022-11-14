@@ -1,4 +1,3 @@
-## **Contents**
 * [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#Web-Actions)
 * [WebService Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#Webservice-actions)
 * [Mobile Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#Mobile-Actions)
