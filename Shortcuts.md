@@ -1,5 +1,3 @@
-## Shortcuts
-
 **File Menu**
 
 | Shortcut Keys    | Description              |
