@@ -1,8 +1,8 @@
 ## **Contents**
-* [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Web-Actions)
-* [WebService Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Webservice-actions)
-* [Mobile Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#Mobile)
-* [WebPage Performance Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Getting-Started#WebPage-Performance-Actions)
+* [Web Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#Web-Actions)
+* [WebService Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#Webservice-actions)
+* [Mobile Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#Mobile)
+* [WebPage Performance Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#WebPage-Performance-Actions)
 
 ## Web-Actions
 ### **<u>Basic</u>**
