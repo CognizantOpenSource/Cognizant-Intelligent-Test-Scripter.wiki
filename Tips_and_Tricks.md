@@ -276,7 +276,7 @@ If you want to run all the test cases in your test set in one session in the sam
 
 ## **<u>User Defined Variables</u>**
 
-In Cognizant Intelligent Test Scripter you can create a user defined variable and usethe variable to access data in multiple test cases.
+In Cognizant Intelligent Test Scripter you can create a user defined variable and use the variable to access data in multiple test cases.
 
 ### When Will It Be Useful?
 
@@ -288,11 +288,11 @@ If you are using the user defined variable, you can directly pass the variable v
 
 ### How To Pass The Data To Your Test Case Using The User Defined Variable?
 
-Suppose in all your test cases that you create, you first navigate to a particular URL and then perform your 􀂧ow, you can hard code the URL to all you test cases as shown below.
+Suppose in all your test cases that you create, you first navigate to a particular URL and then perform your row, you can hard code the URL to all you test cases as shown below.
 
 **Please note** there might be some cases where the URL is environment dependent i.e. the URL is different for different environment. In that case you will have to go to each and every test case in your project and change the URL in all the test cases manually.
 
-![](Images/UserDefinedVariables1.png))
+![](Images/UserDefinedVariables1.png)
 
 These issues can be eliminated by using user defined variables to pass the common data (URL in this case)
 
@@ -302,11 +302,11 @@ Go to **Configurations -> Settings -> UserDefined**
 
 ![](Images/UserDefinedVariables2.png)
 
-Add the variable and pass the value –
+Add the variable and pass the value 
 
 ![](Images/UserDefinedVariables3.png)
 
-Now, you will be able to use the variable inside your test case as shown below –
+Now, you will be able to use the variable inside your test case as shown below
 
 ![](Images/UserDefinedVariables4.png)
 
