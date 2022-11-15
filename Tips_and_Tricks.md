@@ -257,8 +257,6 @@ You can also create standalone reports for the test cases or test sets. Before e
 
 ## **<u>Use Existing Browser</u>**
 
-## Use Existing Browser
-
 **Use Case:**
 
 If you want to run all the test cases in your test set in one session in the same browser in which the first test case is configured, then you can use this option.
@@ -278,7 +276,7 @@ If you want to run all the test cases in your test set in one session in the sam
 
  * In the Run settings window, check the option Use Existing Browser and click on Save
 
- * Now when you run the test set, all your test cases will be executed in thebrowser configured for the first test case in the test set in one session,irrespective of the browser names configured for the rest of the test cases.
+ * Now when you run the test set, all your test cases will be executed in the browser configured for the first test case in the test set in one session, irrespective of the browser names configured for the rest of the test cases.
 
 > **NOTE:** This option is not applicable for parallel execution
 
@@ -286,27 +284,25 @@ If you want to run all the test cases in your test set in one session in the sam
 
 ## **<u>User Defined Variables</u>**
 
-## User Defined Variables
-
 In Cognizant Intelligent Test Scripter you can create a user defined variable and usethe variable to access data in multiple test cases.
 
 ## When Will It Be Useful?
 
 This feature really comes in handy when you have to use the same data across multiple test cases.
 
-If you are using global data sheet to pass data which is common to various testcases, you will have to map the data in the global data sheet to test data sheets ofthe respective test cases, which is a bit cumbersome.
+If you are using global data sheet to pass data which is common to various testcases, you will have to map the data in the global data sheet to test data sheets of the respective test cases, which is a bit cumbersome.
 
-If you are using the user defined variable, you can directly pass the variable value tothe test case i.e. mapping the data to the test data sheets in respective test casescan be skipped.
+If you are using the user defined variable, you can directly pass the variable value to the test case i.e. mapping the data to the test data sheets in respective test cases can be skipped.
 
 ## How To Pass The Data To Your Test Case Using The User Defined Variable?
 
-Suppose in all your test cases that you create, you 􀂦rst navigate to a particular URL and then perform your 􀂧ow, you can hard code the URL to all you test cases asshown below.
+Suppose in all your test cases that you create, you first navigate to a particular URL and then perform your 􀂧ow, you can hard code the URL to all you test cases as shown below.
 
-**Please note** there might be some cases where the URL is environment dependenti.e. the URL is different for different environment. In that case you will have to go to each and every test case in your project and change the URL in all the test cases manually.
+**Please note** there might be some cases where the URL is environment dependent i.e. the URL is different for different environment. In that case you will have to go to each and every test case in your project and change the URL in all the test cases manually.
 
 ![](Images/UserDefinedVariables1.png))
 
-These issues can be eliminated by using user de􀂦ned variables to pass the commondata (URL in this case)
+These issues can be eliminated by using user defined variables to pass the common data (URL in this case)
 
 **To create a user defined variable?** 
 
@@ -322,7 +318,7 @@ Now, you will be able to use the variable inside your test case as shown below �
 
 ![](Images/UserDefinedVariables4.png)
 
-If you wish to run the test case in different environment now, you can simply changethe value for the user de􀂦ned variable and the change will be re􀂧ected in all yourtest cases where the variable is used.
+If you wish to run the test case in different environment now, you can simply change the value for the user defined variable and the change will be reflected in all your test cases where the variable is used.
 
 <br> 
 
