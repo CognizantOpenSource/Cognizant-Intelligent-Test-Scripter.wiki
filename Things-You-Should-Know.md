@@ -1,8 +1,6 @@
-# Things You Should Know
-
 ## Environment Based Execution
 
-Environment based execution allows you to con􀂦gure your test cases to run them in
+Environment based execution allows you to configure your test cases to run them in
 multiple environments. It is achieved by creating data sheets for each environment.
 
 To create data sheets for environment-based execution, please follow the steps
@@ -41,7 +39,7 @@ Identify the Data column name which is common across multiple data sheets.
 
 ![](Images\Things4.png)
 
-Select that data value and click on **global data** icon, as shown in the image above.Give the global data id, in the respective window, as shown below,
+Select that data value and click on **global data** icon, as shown in the image above. Give the global data id, in the respective window, as shown below,
 
 ![](Images\Things5.png)
 
@@ -129,7 +127,7 @@ Standards to be followed while writing custom functions are described below.
 
     > For example, if you use 5, then Cognizant Intelligent Test Scripter iterate only the 5th iteration and all its sub iterations.
 
-> **Note:** Subiterations will work according to the de􀂦nition of **Start Param** and **End Param** in the Test Design panel.
+> **Note:** Subiterations will work according to the definition of **Start Param** and **End Param** in the Test Design panel.
 
 **Looping Without Test Datasheet**
 
@@ -141,14 +139,14 @@ Standards to be followed while writing custom functions are described below.
 
 ## Execution Of Scripts In Safari 10
 
-Consider the following points,taken from the o􀂨cial links, before performing
+Consider the following points, taken from the official links, before performing
 execution in Safari,
 
  * As a WebDriver test is executing in an Automation window, any attempts to interact with the window or web content could derail the test by unexpectedly changing the state of the page. To prevent this from happening, Safari installs a “glass pane” over the Automation window while the test is running. This blocks any stray interactions (mouse, keyboard, resizing, and so on) from affecting the Automation window.
 
- * The old SafariDriver implementation is no longer maintained and should not be used. You do not need to download anything besides Safari 10 to get the Appledeveloped driver
+ * The old Safari Driver implementation is no longer maintained and should not be used. You do not need to download anything besides Safari 10 to get the Apple developed driver
 
- * Some users reported that they could not get safaridriver to run correctly after installing **Safari 10** on **El Capitan**. After installing Sierra the execution occurred Safari’s driver restricts the number of active WebDriver sessions. Only one Safari browser instance can be running at any given time, and only one WebDriver session can be attached to the browser instance at a time.
+ * Some users reported that they could not get safari driver to run correctly after installing **Safari 10** on **El Capitan**. After installing Sierra the execution occurred Safari’s driver restricts the number of active WebDriver sessions. Only one Safari browser instance can be running at any given time, and only one WebDriver session can be attached to the browser instance at a time.
 
 > **Note**: For more information, refer [here](https://webkit.org/blog/6900/webdriversupport-in-safari-10/)
 
@@ -176,9 +174,9 @@ Here you compare the **Har** files that you have in your project and also set **
 
 Follow the steps below to perform **schedule run**
 
- * Launch **Cognizant Intelligent Test Scripter Scheduler** by navigating to **Configuration>Schedule Run** and con􀂦gure it as per your requirements.
+ * Launch **Cognizant Intelligent Test Scripter Scheduler** by navigating to **Configuration>Schedule Run** and configure it as per your requirements.
 
- * Provide the name of your task and test set details and the time and the date on which you want to execute the speci􀂦ed test sets.You can also add the arguments here, these are similar to the command line arguments used in Cognizant Intelligent Test Scripter.
+ * Provide the name of your task and test set details and the time and the date on which you want to execute the specified test sets. You can also add the arguments here, these are similar to the command line arguments used in Cognizant Intelligent Test Scripter.
 
  * Arguments that can be added are
 
@@ -193,7 +191,7 @@ Follow the steps below to perform **schedule run**
 
  * Click on **Triggers** tab then click on Edit
 
- * Now you can con􀂦gure it as per your requirements as shown below.
+ * Now you can configure it as per your requirements as shown below.
 
 ## **How To Handle Random Actions/Pop up Windows?**
 
@@ -268,7 +266,7 @@ Now when you run this script, the corresponding **.exe** file will be executed.
 
 ## **User Defined Variables In Cognizant Intelligent Test Scripter.**
 
-User Defined variables can be created and de􀂦ned by two ways as given below.
+User Defined variables can be created and defined by two ways as given below.
 
  * Using the actions **AddVar** and **AddGlobalVar**. **AddVar** action will let you de􀂦ne a variable whose scope is throughout the execution of your test case and is valid for all the sub-iterations of the iteration 1 of your test case. But **AddGlobalVar** action will let you de􀂦ne a variable whose scope is throughout the execution of your test set. Click [here](../actions/webactions.html#addvar) for more details on the given actions.
 
@@ -340,7 +338,7 @@ return args[0];
 
  * Now, If you run both the test cases in a test set, one single session, your scenario will be accomplished, as shown below.
 
-> **Note:** Make sure that the order of your test cases are con􀂦gured right in the test execution panel.
+> **Note:** Make sure that the order of your test cases are configured right in the test execution panel.
 
 ## How To Integrate Cognizant Intelligent Test Scripter With Perfecto And HP Mobile Center?
 
@@ -363,7 +361,7 @@ Follow the steps below, to create an emulator for **Perfecto** or **HP Mobile Ce
 
 **Note:**
 
-If you are getting the following error while running your scripts especially through Perfecto and in cognizant network, the required **perfecto** certficate is missing in your system.
+If you are getting the following error while running your scripts especially through Perfecto and in cognizant network, the required **perfecto** certificate is missing in your system.
 
 Hence do the following steps to get the certificate added to your system java.
 
@@ -375,7 +373,7 @@ Hence do the following steps to get the certificate added to your system java.
 
  * Click on **Details** and **Export**
 
- * Save the certifiate by giving name and location in the following window,
+ * Save the certificate by giving name and location in the following window,
 
  * Open command prompt and use the following command to add that certificate to the **cacerts** file present in your system java location.
 
@@ -434,18 +432,3 @@ steps and running the test case in debug mode.
 > **Note**: To debug the test case from the Cognizant Intelligent Test Scripter Engine, please refer the FAQ on engine
 
 > **Note**: In addition to adding breakpoints to the test steps, you can comment the selected test steps as well, by performing right click and choosing the option **Toggle Comments**.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
