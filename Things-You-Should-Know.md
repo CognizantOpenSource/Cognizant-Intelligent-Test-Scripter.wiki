@@ -8,7 +8,7 @@ below to create new environments and add data sheets to the same
 
  * Navigate to **Test Data>Multiple Environment** and click on the **Multiple Environment** option to enable the same.
 
-![](Images\Things1.png)
+![](Images/Things1.png)
 
  * Click on the **'+'** sign, as shown in the image below to create a new environment.
 
@@ -18,11 +18,11 @@ below to create new environments and add data sheets to the same
 
  * Click on **create** to create the same
 
-![](Images\Things2.png)
+![](Images/Things2.png)
 
  * After this, just select the environment for execution from **Configuration>Run Settings** and choose the environment under **Environment** option
 
-![](Images\Things3.png)
+![](Images/Things3.png)
 
 > **Note:** You can also select a test set and save the environment based settings for the same under the Quick Settings section of the Execution Panel. All the test cases in the test set will run with the test data chosen from the selected environment and if the particular data sheet or the column is not available in the environment selected then it will search for the same in the Default set of data sheets.
 
@@ -37,25 +37,25 @@ data across multiple test cases.
 
 Identify the Data column name which is common across multiple data sheets.
 
-![](Images\Things4.png)
+![](Images/Things4.png)
 
 Select that data value and click on **global data** icon, as shown in the image above. Give the global data id, in the respective window, as shown below,
 
-![](Images\Things5.png)
+![](Images/Things5.png)
 
 You will get the global id in the global data sheet, as shown below.
 
-![](Images\Things6.png)
+![](Images/Things6.png)
 
 ## How To Rename Project?
 
  * To rename your project, right click on the project name from the **Test Plan** section and choose **Details** from the context menu option.
 
-![](Images\Things7.png)
+![](Images/Things7.png)
 
  * The **Project Details** window opens and the following options are available in the window, as shown below.
 
-![](Images\Things8.png)
+![](Images/Things8.png)
 
  * To rename your project, give the new name in the **Project Name text box** and click on **Rename**. Your project will be renamed.
 
@@ -67,7 +67,7 @@ You will get the global id in the global data sheet, as shown below.
 
 > A reusable test case can be executed with a desired set of data by providing the sub iteration index in the Input column. It will fetch the data set from the data sheet with the desired index and use it within the test case. This is very useful when you want to execute the same reusable component, inside a single test case, with different set set of data passed each time.
 
-![](Images\Things9.png)
+![](Images/Things9.png)
 
 ## **Points To Remember While Injecting Script**
 
@@ -93,7 +93,7 @@ Standards to be followed while writing custom functions are described below.
 
 **NOTE:** In Test Design panel, users are only given access to Iteration 1 and its various Subiterations
 
-![](Images\Things10.png)
+![](Images/Things10.png)
 
  * For the above image, Steps 11 to 18 will be executed 2 times (equal to the number of Sub iterations for Iteration 1)
 
@@ -111,7 +111,7 @@ Standards to be followed while writing custom functions are described below.
 
  * **NOTE:** In the Test Execution panel, you are given access to all Iterations and their Sub iterations.
 
-![](Images\Things11.png)
+![](Images/Things11.png)
 
  * In the above image, there are some options given under the Iteration column
 
@@ -133,7 +133,7 @@ Standards to be followed while writing custom functions are described below.
 
  * To repeat few steps, use Start Loop and w**End Loop:@n**.
 
-![](Images\Things12.png)
+![](Images/Things12.png)
 
  * In the above image, Start Loop is at Step 2 and **End Loop:@5** is at Step 8. So, Step 2 to 8 will be repeated 5 times.
 
@@ -185,7 +185,7 @@ Follow the steps below to perform **schedule run**
 > setVar <arg Create/Set user de􀂦ned variable [-setVar "var=value"]
 > standalone_report Create Standalone Report instead of Relative one Open
 
-![](Images\Things13.png)
+![](Images/Things13.png)
 
  *Open **windows Task Scheduler (Start>Control Panel>System and Maintenance>Administrative Tools>Task Scheduler)** and search for the task you scheduled in Cognizant Intelligent Test Scripter and **double click** it.
 
@@ -254,8 +254,8 @@ supporting java development).
 The below image shows a sample scenario involving Ajax controls:
 
  * The above scenario can be handled in your test case by using wait actions as shown in the image below:
-
 ## **How Do I Call My AutoIT scripts in Cognizant Intelligent Test Scripter?**
+
 
 To call any **exe** file and execute the same directly from the UI, follow the procedure
 below,
@@ -308,7 +308,7 @@ Follow the steps below to access those options.
 
  * Consider the custom method below that uses the **Data** keyword which will process the concatenate function and open the URL.
 
-![](Images\Things14.png)
+![](Images/Things14.png)
 
 **Note**: It is also possible to combine two relevant functions for optimum usage . For example,=**Concat(Diaphragm,=Round(360.45))** in the input column will return the following result **Diaphragm360**.
 
