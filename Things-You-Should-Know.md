@@ -154,7 +154,7 @@ execution in Safari,
 
 Create Har files 
 
- * Refer the actions section [WebPage Performance Actions](../actions/performanceaction.html#webpage-performance-actions) of the document to check how to use the Performance testing actions
+ * Refer the actions section [WebPage Performance Actions](https://github.com/CognizantOpenSource/Cognizant-Intelligent-Test-Scripter/wiki/Actions#WebPage-Performance-Actions) of the document to check how to use the Performance testing actions
 
  * Navigate to **Configuration>Run Settings** and check the **Performance Reporting** check box under the **Run settings tab**.
 
