@@ -1,4 +1,4 @@
-> Behavior-driven development (BDD) is a software development methodology in which an application is specified ed and designed by describing how its behavior should appear to an outside observer.
+> Behavior-driven development (BDD) is an Agile software development methodology in which an application is documented and designed around the behavior a user expects to experience when interacting with it. By encouraging developers to focus only on the requested behaviors of an app or program, BDD helps to avoid bloat, excessive code, unnecessary features or lack of focus.
 
 ## Cognizant Intelligent Test Scripter BDD Editor
 
