@@ -1,5 +1,3 @@
-# Miscellaneous
-
 ## How To Customize The Webdriver?
 
 > The easiest and recommended way is to configure the machine that will run the test. If that is not possible or you want your test to run with a different configuration or proxy, then you may use the following technique. The technique uses a **capabilities** object that temporarily changes the system settings and changes it back to the original state after execution.
