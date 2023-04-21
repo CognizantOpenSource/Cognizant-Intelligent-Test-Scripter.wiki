@@ -37,13 +37,15 @@
 
 - Object Spy For MobileNative Apps[IOS and Android]  
 
-- Test Management module(QC , JIRA-Zephyr , TFS)
+- Test Management module(QC , JIRA-Zephyr , TFS, Azure DevOps)
+
+- Webservices *REST* and *SOAP API* testing
 
 - Send Reports in mail after Execution
 
 - Execute failed testcases in a test set automatically after a run
 
-- Custom methods,externalize the custom actions/methods as separate project
+- Custom methods, externalize the custom actions/methods as separate project
 
 - CLI to support multiple switches and command line variables
 
