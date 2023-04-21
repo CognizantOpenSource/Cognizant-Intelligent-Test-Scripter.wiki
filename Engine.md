@@ -1,4 +1,3 @@
-# Engine
 
 Cognizant Intelligent Test Scripter lets users view the overall engine structure
 available in the installation location. This is where the methods corresponding to
@@ -25,7 +24,7 @@ of **engine** and **custom method** project
 
 ![](Images/Engine2.png)
 
- * Here you can view the source code for every prede􀂦ned action in Cognizant
+ * Here you can view the source code for every predefined action in Cognizant
 Intelligent Test Scripter, under the respective java class file.
 
 > **Note**: After Importing the **Engine** java project, ensure that the project is imported properly.
@@ -97,8 +96,7 @@ script window.
 **Method 2**
 
 You can also create a new java project and define your custom methods in it and
-export this project separately as a jar file in the location **<installation
-location>\lib\commands**
+export this project separately as a jar file in the location **<installationlocation>\lib\commands**
 
  * In the UI, go to **Automation->Create CM Project**. Give the location where the
 Project is to be created and click on Create Project.
@@ -121,7 +119,7 @@ Follow the steps below, to do the same,
 
  ![](Images/Engine8.png)
 
- * Export only the src folder and provide the path as **<installation location>\lib\commands\< jar name >**, as shown in the image below,
+ * Export only the src folder and provide the path as **<installationlocation>\lib\commands\< jar name >**, as shown in the image below,
 
 ![](Images/Engine9.png)
 
