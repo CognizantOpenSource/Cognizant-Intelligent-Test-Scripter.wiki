@@ -39,7 +39,7 @@
 
 - Test Management module(QC , JIRA-Zephyr , TFS, Azure DevOps)
 
-- Webservices *REST* and *SOAP API* testing
+- Webservices **REST API** and **SOAP API** testing
 
 - Send Reports in mail after Execution
 
