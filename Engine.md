@@ -91,6 +91,9 @@ If jdk path is not set in the **Run.bat** file or in the system **Path** variabl
 In case of any compilation errors you can watch the console section of the Inject
 script window.
 
+
+
+
 > **Note:** After injecting your method, click on the icon and your custom method will be available in the UI, if you have given the **Action** method for validation in your custom method.
 
 **Method 2**
@@ -130,6 +133,22 @@ Follow the steps below, to do the same,
 You can also place your custom method in the Engine and export the Engine as a
 Jar file again for the changes to be visible in the UI.
 
+  **How To Add Custom Functions For Test Data Generation**
+
+  **com.cognizant.cognizantits.engine.util.data.fx; > Functions.java** add your custom function as below
+
+  ```
+  public Object CustomLogic(String... args) {
+  try {
+  return "Write your custom Logic";
+  } catch (Exception ex) {
+  Logger.getLogger(Functions.class.getName()).log(Level.SEVERE, null,
+  ex);
+  }
+  return args[0];
+  }
+  ```
+
 Follow the steps below to export and hence replace the cognizant-intelligent-testscripter-
 engine.jar in the installation location under the lib folder.
 
@@ -146,6 +165,25 @@ engine.jar in the installation location under the lib folder.
 Export only the src folder and provide the path as **<installation location>\lib\cognizant-intelligent-test-scripter-engine.jar**, as shown in the image below,
 
 ![](Images/Engine11.png)
+
+## Points To Remember While Injecting Script
+
+Standards to be followed while writing custom functions are described below.
+
+ * Do not provide any package declarations when you inject through **Inject Script**.
+
+ * Custom Functions should be **public**.
+
+ * Custom Functions should be of **void** type (It should not return anything)
+
+ * Custom Function should not contain parameters (use **Data** or **Input** keyword for fetching data from Cognizant Intelligent Test Scripter Input column)
+
+ * Do not inject anything that is available within the **Engine folder**.
+
+ * Use **Engine** to write custom code that requires the use of any external library.
+
+
+**Note:** You need to have **jdk** to perform Inject script, since the .java 􀂦les containing the source code needs to be compiled in to .class file for execution.
 
 ## How to run/debug a test case from Engine?
 
